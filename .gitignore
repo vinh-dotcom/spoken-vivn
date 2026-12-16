@@ -1,0 +1,6 @@
+.env
+.env.*
+.spoken-cache/
+sync-output/
+node_modules/
+.DS_Store

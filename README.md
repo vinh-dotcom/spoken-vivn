@@ -1,1 +1,74 @@
 # spoken-vivn
+
+Công cụ đồng bộ bản dịch tiếng Việt từ **Viet Craft** (`viVN-vietcraft/*.csv`) lên nền tảng **spoken.quest** thông qua Spoken Text API v1.
+
+## Yêu cầu
+
+- Node.js 20+ (không cần cài thêm package ngoài).
+- API token của `spoken.quest` cho ngôn ngữ `viVN` (tạo tại https://spoken.quest/profile).
+
+## Cách sử dụng
+
+1. Xuất biến môi trường chứa token (không lưu token vào Git):
+
+```bash
+export SPOKEN_TOKEN="spk_..."
+```
+
+2. Kiểm tra quyền của token (`layers.original` và `layers.override`):
+
+```bash
+node scripts/sync-spoken.mjs whoami
+```
+
+3. Tải dữ liệu hiện tại của `viVN` từ `spoken.quest` về bộ nhớ đệm cục bộ (`.spoken-cache/`):
+
+```bash
+node scripts/sync-spoken.mjs pull
+```
+
+4. Tạo kế hoạch đồng bộ và kiểm tra cảnh báo (không ghi lên server):
+
+```bash
+# Mặc định giữ phần tiếng Việt trong thẻ {slowo_klucz=EN;VI}
+node scripts/sync-spoken.mjs plan --keyword vi
+```
+
+Các file báo cáo sẽ được tạo trong `sync-output/` (đã nằm trong `.gitignore`):
+- `sync-output/plan.json`: toàn bộ danh sách dòng cần thêm/cập nhật.
+- `sync-output/warnings.json`: các dòng có ký tự đặc biệt hoặc lỗi cần kiểm tra thủ công.
+- `sync-output/diff-sample.json`: mẫu so sánh giữa bản trên Spoken và bản Viet Craft.
+
+5. Xem trước và đẩy bản dịch lên `spoken.quest`:
+
+```bash
+# Xem trước (dry-run, chưa gửi PATCH)
+node scripts/sync-spoken.mjs push --limit 10
+
+# Đẩy thử 10 dòng đầu tiên (thêm --yes để ghi thật)
+node scripts/sync-spoken.mjs push --limit 10 --yes
+
+# Đẩy toàn bộ (tự động chia batch 500 dòng và lưu batchId vào sync-output/batches.jsonl)
+node scripts/sync-spoken.mjs push --yes
+```
+
+Tuỳ chọn bổ sung cho `push`:
+- `--layer auto|original|override`: chọn lớp ghi (`original` cần quyền Text Maintainer `text`; `override` ghi đè câu đọc cho team trên các dòng đã có bản `original`).
+- `--only all|new|update`: chỉ đẩy dòng mới, dòng cập nhật, hoặc cả hai.
+- `--source all|accept|progress|complete|gossip|followup|chatter`: lọc theo loại thoại.
+- `--include-names`: cập nhật thêm tiêu đề nhiệm vụ (chỉ áp dụng cho lớp `original`).
+
+6. Hoàn tác một batch nếu cần:
+
+```bash
+node scripts/sync-spoken.mjs rollback <batchId>
+```
+
+## Quy tắc chuẩn hoá tự động
+
+Script [`scripts/sync-spoken.mjs`](scripts/sync-spoken.mjs) tự động xử lý:
+- Giữ phần tiếng Việt trong `{slowo_klucz=Tiếng Anh;Tiếng Việt}`.
+- Chuyển `<name>`, `<class>`, `<race>` (không phân biệt hoa thường) sang `$N`, `$C`, `$R`.
+- Chuyển nhánh giới tính `<nam/nữ>` sang `$Gnam:nữ;` (tự tách bản Nam/Nữ trên Spoken hoặc chọn đúng nhánh nếu đã tách sẵn).
+- Ghép các đoạn `line_nb` của cùng một nhiệm vụ/hội thoại bằng `\n\n`, giữ nguyên `<Lời dẫn chuyện>` và `<thẻ cảm xúc>`.
+- Lọc mã màu `|c...|r`, `|cn...:|r`, `|5` sót và chạy kiểm tra `text-gate` giống Spoken trước khi đẩy.
