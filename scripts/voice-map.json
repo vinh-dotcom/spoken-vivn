@@ -1,0 +1,82 @@
+{
+  "locale": "viVN",
+  "defaults": {
+    "voice_id": "Hải Đăng",
+    "speed": 1.0,
+    "temperature": 0.8,
+    "use_pronunciation_dict": true,
+    "strip_unsupported_tags": true
+  },
+  "slots": {
+    "narrator-male": { "voice_id": "Thiền Tâm Đức", "speed": 0.95, "temperature": 0.75, "note": "Người dẫn chuyện / đồ vật / bảng tin (trầm ấm, kể chuyện)" },
+
+    "human-male-official": { "voice_id": "Minh Đức", "speed": 0.98, "note": "Con người nam - quan chức/chỉ huy (Bắc, đĩnh đạc)" },
+    "human-male-standard": { "voice_id": "Hải Đăng", "speed": 1.0, "note": "Con người nam - dân thường (Bắc, tự nhiên)" },
+    "human-male-warrior": { "voice_id": "Quốc Tuấn", "speed": 0.98, "note": "Con người nam - chiến binh/lính gác (Bắc, rắn rỏi)" },
+    "human-female-official": { "voice_id": "Mai Anh", "speed": 0.98, "note": "Con người nữ - quan chức (Bắc, rõ ràng)" },
+    "human-female-standard": { "voice_id": "Đoan Trang", "speed": 1.0, "note": "Con người nữ - dân thường (Bắc, tự nhiên)" },
+    "human-female-warrior": { "voice_id": "Trúc Ly", "speed": 1.0, "note": "Con người nữ - chiến binh (Bắc, dứt khoát)" },
+
+    "dwarf-male-grim": { "voice_id": "Quang Sơn", "speed": 0.93, "note": "Người lùn nam - nghiêm nghị/trầm (Trung)" },
+    "dwarf-male-guard": { "voice_id": "Thái Sơn", "speed": 0.97, "note": "Người lùn nam - lính gác (Nam, dày tiếng)" },
+    "dwarf-male-standard": { "voice_id": "Đức Trí", "speed": 0.98, "note": "Người lùn nam - tiêu chuẩn (Nam, đọc truyện)" },
+    "dwarf-female-guard": { "voice_id": "Ngọc Trân", "speed": 0.98, "note": "Người lùn nữ - lính gác (Trung)" },
+    "dwarf-female-maternal": { "voice_id": "Kim Thanh", "speed": 0.95, "note": "Người lùn nữ - ấm áp/lớn tuổi (Nam)" },
+    "dwarf-female-young": { "voice_id": "Mỹ Duyên", "speed": 1.03, "note": "Người lùn nữ - trẻ trung (Nam)" },
+
+    "gnome-male-standard": { "voice_id": "Xuân Vĩnh", "speed": 1.06, "note": "Gnome nam - tiêu chuẩn (nhanh nhẹn)" },
+    "gnome-male-young": { "voice_id": "Adam", "speed": 1.08, "note": "Gnome nam - trẻ (Nam, năng động)" },
+    "gnome-male-zany": { "voice_id": "Adam bựa", "speed": 1.08, "temperature": 0.95, "note": "Gnome nam - lập dị/hài hước" },
+    "gnome-female-happy": { "voice_id": "Mỹ Duyên", "speed": 1.08, "note": "Gnome nữ - vui vẻ" },
+    "gnome-female-nerdy": { "voice_id": "Thùy Dung", "speed": 1.05, "note": "Gnome nữ - mọt sách/kỹ sư" },
+    "gnome-female-standard": { "voice_id": "Trúc Ly", "speed": 1.05, "note": "Gnome nữ - tiêu chuẩn" },
+
+    "nightelf-male-official": { "voice_id": "Thiện Minh", "speed": 0.94, "note": "Night Elf nam - trưởng lão/quan chức (kể chuyện)" },
+    "nightelf-male-standard": { "voice_id": "Thanh Bình", "speed": 0.96, "note": "Night Elf nam - tiêu chuẩn (điềm đạm)" },
+    "nightelf-male-warrior": { "voice_id": "Phạm Tuyên", "speed": 0.97, "note": "Night Elf nam - chiến binh" },
+    "nightelf-female-priestess": { "voice_id": "Ngọc Linh", "speed": 0.94, "note": "Night Elf nữ - nữ tư tế Elune (nhẹ nhàng, huyền bí)" },
+    "nightelf-female-sentinel": { "voice_id": "Quỳnh Anh", "speed": 0.98, "note": "Night Elf nữ - lính canh Sentinel" },
+    "nightelf-female-standard": { "voice_id": "Ngọc Huyền", "speed": 0.97, "note": "Night Elf nữ - tiêu chuẩn" },
+
+    "bloodelf-male": { "voice_id": "Minh Triết", "speed": 0.98, "note": "Blood Elf nam (tinh tế, lịch thiệp)" },
+    "bloodelf-female": { "voice_id": "Thục Đoan", "speed": 0.98, "note": "Blood Elf nữ (kiêu sa)" },
+
+    "skybourneelf-male-3775": { "voice_id": "Thanh Bình", "speed": 0.96, "note": "High/Skybourne Elf nam 1" },
+    "skybourneelf-male-3776": { "voice_id": "Thiện Minh", "speed": 0.96, "note": "High/Skybourne Elf nam 2" },
+    "skybourneelf-female-3773": { "voice_id": "Ngọc Linh", "speed": 0.96, "note": "High/Skybourne Elf nữ 1" },
+    "skybourneelf-female-3774": { "voice_id": "Ngọc Huyền", "speed": 0.96, "note": "High/Skybourne Elf nữ 2" },
+
+    "orc-male-guard": { "voice_id": "Quốc Tuấn", "speed": 0.92, "note": "Orc nam - lính gác/Grunt (nên clone giọng trầm khàn sau)" },
+    "orc-male-shady": { "voice_id": "Adam bựa", "speed": 0.95, "temperature": 0.85, "note": "Orc nam - pháp sư hắc ám/đạo tặc" },
+    "orc-male-standard": { "voice_id": "Thái Sơn", "speed": 0.93, "note": "Orc nam - tiêu chuẩn (Nam, trầm)" },
+    "orc-female-shaman": { "voice_id": "Kim Thanh", "speed": 0.93, "note": "Orc nữ - Shaman (trầm ổn)" },
+    "orc-female-standard": { "voice_id": "Ngọc Trân", "speed": 0.96, "note": "Orc nữ - tiêu chuẩn" },
+    "orc-female-warrior": { "voice_id": "Mai Anh", "speed": 0.96, "note": "Orc nữ - chiến binh (mạnh mẽ)" },
+
+    "tauren-male-elder": { "voice_id": "Thiền Tâm Đức", "speed": 0.88, "temperature": 0.72, "note": "Tauren nam - trưởng lão (rất trầm, chậm rãi)" },
+    "tauren-male-shaman": { "voice_id": "Thiện Minh", "speed": 0.90, "note": "Tauren nam - Shaman (ôn tồn)" },
+    "tauren-male-warrior": { "voice_id": "Quang Sơn", "speed": 0.90, "note": "Tauren nam - chiến binh" },
+    "tauren-female-official": { "voice_id": "Thục Đoan", "speed": 0.92, "note": "Tauren nữ - thủ lĩnh" },
+    "tauren-female-shaman": { "voice_id": "Ngọc Linh", "speed": 0.90, "note": "Tauren nữ - Shaman" },
+    "tauren-female-standard": { "voice_id": "Kim Thanh", "speed": 0.92, "note": "Tauren nữ - tiêu chuẩn" },
+
+    "troll-male-dark": { "voice_id": "Đức Trí", "speed": 0.92, "note": "Troll nam - phù thủy/bóng tối" },
+    "troll-male-shaman": { "voice_id": "Thái Sơn", "speed": 0.93, "note": "Troll nam - Shaman" },
+    "troll-male-standard": { "voice_id": "Adam", "speed": 0.97, "note": "Troll nam - tiêu chuẩn (Nam, phóng khoáng)" },
+    "troll-female-laidback": { "voice_id": "Thùy Dung", "speed": 0.95, "note": "Troll nữ - thong thả" },
+    "troll-female-old": { "voice_id": "Kim Thanh", "speed": 0.88, "note": "Troll nữ - lớn tuổi" },
+    "troll-female-standard": { "voice_id": "Mỹ Duyên", "speed": 0.97, "note": "Troll nữ - tiêu chuẩn" },
+
+    "scourge-male-dark": { "voice_id": "Minh Triết", "speed": 0.88, "temperature": 0.72, "note": "Undead/Forsaken nam - lạnh lùng, u ám" },
+    "scourge-male-standard": { "voice_id": "Phạm Tuyên", "speed": 0.90, "note": "Undead/Forsaken nam - tiêu chuẩn" },
+    "scourge-male-warrior": { "voice_id": "Minh Đức", "speed": 0.90, "note": "Undead/Forsaken nam - chiến binh" },
+    "scourge-female-magic": { "voice_id": "Quỳnh Anh", "speed": 0.90, "note": "Undead/Forsaken nữ - pháp sư" },
+    "scourge-female-standard": { "voice_id": "Đoan Trang", "speed": 0.90, "note": "Undead/Forsaken nữ - tiêu chuẩn" },
+    "scourge-female-warrior": { "voice_id": "Thục Đoan", "speed": 0.92, "note": "Undead/Forsaken nữ - chiến binh" },
+
+    "goblin-male-gruff": { "voice_id": "Adam bựa", "speed": 1.03, "temperature": 0.9, "note": "Goblin nam - cộc cằn/lái buôn" },
+    "goblin-male-guard": { "voice_id": "Quốc Tuấn", "speed": 1.04, "note": "Goblin nam - lính đánh thuê" },
+    "goblin-male-zany": { "voice_id": "Adam", "speed": 1.1, "temperature": 0.95, "note": "Goblin nam - tăng động/kỹ sư" },
+    "goblin-female-zany": { "voice_id": "Mỹ Duyên", "speed": 1.1, "temperature": 0.95, "note": "Goblin nữ - lanh lợi" }
+  }
+}
