@@ -57,6 +57,7 @@ Tuỳ chọn bổ sung cho `push`:
 - `--only all|new|update`: chỉ đẩy dòng mới, dòng cập nhật, hoặc cả hai.
 - `--source all|accept|progress|complete|gossip|followup|chatter`: lọc theo loại thoại.
 - `--include-names`: cập nhật thêm tiêu đề nhiệm vụ (chỉ áp dụng cho lớp `original`).
+- `--names-only`: đẩy riêng các tiêu đề nhiệm vụ mà nội dung thoại đã giống hệt trên Spoken (chỉ áp dụng cho lớp `original`).
 
 6. Hoàn tác một batch nếu cần:
 
@@ -72,3 +73,13 @@ Script [`scripts/sync-spoken.mjs`](scripts/sync-spoken.mjs) tự động xử l�
 - Chuyển nhánh giới tính `<nam/nữ>` sang `$Gnam:nữ;` (tự tách bản Nam/Nữ trên Spoken hoặc chọn đúng nhánh nếu đã tách sẵn).
 - Ghép các đoạn `line_nb` của cùng một nhiệm vụ/hội thoại bằng `\n\n`, giữ nguyên `<Lời dẫn chuyện>` và `<thẻ cảm xúc>`.
 - Lọc mã màu `|c...|r`, `|cn...:|r`, `|5` sót và chạy kiểm tra `text-gate` giống Spoken trước khi đẩy.
+
+---
+
+## Tạo Voice Pack miễn phí trên máy tính với CIT Voice Studio
+
+Repo đi kèm cầu nối OpenAI-compatible để cắm trực tiếp **CIT Voice Studio** (VieNeu-TTS v3 Turbo, 25 giọng tiếng Việt + nhân bản giọng) vào provider `VoiceStudio` của `spoken.quest`:
+
+- [`scripts/cit-voicestudio-bridge.mjs`](scripts/cit-voicestudio-bridge.mjs): máy chủ cầu nối (hỗ trợ khoá `BRIDGE_API_KEY`, hàng đợi tuần tự, chuẩn hoá thẻ cảm xúc, tự nạp lại `voice-map.json`, tự chuyển WAV → MP3 qua `ffmpeg` nếu cần).
+- [`scripts/voice-map.json`](scripts/voice-map.json): bảng ánh xạ đầy đủ **59 slot nhân vật WoW** của Spoken sang **25 giọng VieNeu-TTS v3 Turbo** (kèm `speed`/`temperature` cho từng chủng tộc).
+- [`docs/CIT-VOICESTUDIO-SETUP.md`](docs/CIT-VOICESTUDIO-SETUP.md): hướng dẫn chi tiết từng bước cài đặt CIT Voice Studio, bật Cloudflare Tunnel, kết nối vào `https://spoken.quest/profile` và test tạo thử 5–10 câu đầu tiên.
