@@ -814,25 +814,45 @@ async function cmdPush(flags) {
   const note = flags.note || `sync Viet Craft (${new Date().toISOString().slice(0, 10)})`;
   const apply = Boolean(flags.yes);
 
-  let selected = plan.items.filter((it) => {
-    if (layer === "override" && it.kind === "new") return false;
-    if (only !== "all" && it.kind !== only) return false;
-    if (sourceFilter !== "all" && it.source !== sourceFilter) return false;
-    return true;
-  });
+  const namesOnly = Boolean(flags["names-only"]);
+  let selected;
+  if (namesOnly) {
+    if (layer !== "original") {
+      console.error('Refused: --names-only requires layer="original".');
+      process.exit(1);
+    }
+    const itemKeys = new Set(plan.items.map((i) => `${i.id}#${i.variant}`));
+    selected = plan.nameItems
+      .filter((n) => flags.all ? true : !itemKeys.has(`${n.id}#${n.variant}`))
+      .map((n) => ({
+        id: n.id,
+        variant: n.variant ?? 0,
+        kind: n.currentName == null ? "new" : "update",
+        nameOnly: true,
+        name: n.name,
+        expectedNameVersion: n.expectedNameVersion,
+      }));
+  } else {
+    selected = plan.items.filter((it) => {
+      if (layer === "override" && it.kind === "new") return false;
+      if (only !== "all" && it.kind !== only) return false;
+      if (sourceFilter !== "all" && it.source !== sourceFilter) return false;
+      return true;
+    });
+  }
 
   if (Number.isFinite(limit)) selected = selected.slice(0, limit);
 
   // Optionally attach quest name updates on original layer
   const nameById = new Map();
-  if (flags["include-names"] && layer === "original") {
+  if (!namesOnly && flags["include-names"] && layer === "original") {
     for (const n of plan.nameItems) {
       nameById.set(`${n.id}#${n.variant}`, n);
     }
   }
 
   console.log(
-    `Push mode: ${apply ? "LIVE WRITE (--yes)" : "DRY-RUN PREVIEW (add --yes to write)"}`,
+    `Push mode: ${apply ? "LIVE WRITE (--yes)" : "DRY-RUN PREVIEW (add --yes to write)"}${namesOnly ? " [NAMES ONLY]" : ""}`,
   );
   console.log(
     `Layer: ${layer} | Filter: only=${only}, source=${sourceFilter} | Selected items: ${selected.length} | Batch size: ${batchSize}`,
@@ -846,7 +866,11 @@ async function cmdPush(flags) {
   if (!apply) {
     console.log("\nSample items to be sent (first 5):");
     for (const it of selected.slice(0, 5)) {
-      console.log(`  - ${it.id} (v=${it.expectedVersion ?? "null"}, ${it.kind}): ${it.text.slice(0, 90).replace(/\n/g, "\\n")}`);
+      if (it.nameOnly) {
+        console.log(`  - ${it.id} (nameV=${it.expectedNameVersion ?? "null"}): ${it.name}`);
+      } else {
+        console.log(`  - ${it.id} (v=${it.expectedVersion ?? "null"}, ${it.kind}): ${it.text.slice(0, 90).replace(/\n/g, "\\n")}`);
+      }
     }
     console.log("\nRe-run with --yes to actually PATCH spoken.quest.");
     return;
@@ -861,6 +885,14 @@ async function cmdPush(flags) {
       layer,
       ...(layer === "original" ? { note } : {}),
       items: chunk.map((it) => {
+        if (it.nameOnly) {
+          return {
+            id: it.id,
+            ...(it.variant ? { variant: it.variant } : {}),
+            name: it.name,
+            ...(it.expectedNameVersion != null ? { expectedNameVersion: it.expectedNameVersion } : {}),
+          };
+        }
         const entry = {
           id: it.id,
           ...(it.variant ? { variant: it.variant } : {}),
@@ -882,11 +914,12 @@ async function cmdPush(flags) {
     const counts = {};
     const errors = [];
     for (const r of res.results || []) {
-      const st = r.error ? r.error.code : r.text?.status || "other";
+      const fieldRes = r.text || r.name;
+      const st = r.error ? r.error.code : fieldRes?.status || "other";
       counts[st] = (counts[st] || 0) + 1;
       if (totals[st] !== undefined) totals[st]++;
       else totals.other++;
-      if (r.error || (r.text?.status && !["updated", "unchanged"].includes(r.text.status))) {
+      if (r.error || (fieldRes?.status && !["updated", "unchanged"].includes(fieldRes.status))) {
         errors.push(r);
       }
     }
