@@ -13,7 +13,7 @@ spoken.quest (queue)
 Cloudflare Tunnel (https://<tên-tunnel>.trycloudflare.com hoặc tên miền riêng)
    │  HTTP local (127.0.0.1:8010)
    ▼
-scripts/cit-voicestudio-bridge.mjs  +  scripts/voice-map.json (59 slot WoW -> 25 giọng VieNeu)
+scripts/cit-voicestudio-bridge.mjs  +  scripts/voice-map.json (90 slot WoW -> 25 giọng VieNeu)
    │  HTTP local (127.0.0.1:8001)
    ▼
 CIT Voice Studio (VieNeu-TTS v3 Turbo, chạy trên máy bạn)
@@ -59,7 +59,7 @@ Mở Terminal trong thư mục repo `spoken-vivn`:
    # 1) Kiểm tra kết nối giữa cầu nối và CIT Voice Studio
    curl http://127.0.0.1:8010/health
 
-   # 2) Kiểm tra danh sách 59 slot <slot>@viVN mà spoken.quest sẽ nhìn thấy
+   # 2) Kiểm tra danh sách 90 slot <slot>@viVN mà spoken.quest sẽ nhìn thấy
    curl -H "Authorization: Bearer $BRIDGE_API_KEY" http://127.0.0.1:8010/v1/audio/voices
 
    # 3) Test tạo thử 1 câu thoại MP3 thật trên máy
@@ -114,7 +114,7 @@ Copy địa chỉ này (không có dấu `/` ở cuối).
 2. Bấm **Save**. Ngay khi bấm Save, `spoken.quest` sẽ gọi `GET /v1/audio/voices` qua Cloudflare Tunnel về máy bạn — nếu lưu thành công không báo lỗi nghĩa là kết nối đã thông 100%!
 3. Mở **`https://spoken.quest/viVN/voices`**:
    - Chuyển sang tab **VoiceStudio** và chọn kích hoạt **VoiceStudio** làm bộ tạo giọng cho tiếng Việt (`viVN`).
-   - Bạn sẽ thấy cả **59 slot giọng WoW** đều đã hiện trạng thái khớp sẵn từ [`scripts/voice-map.json`](../scripts/voice-map.json).
+   - Bạn sẽ thấy cả **90 slot giọng WoW** đều đã hiện trạng thái khớp sẵn từ [`scripts/voice-map.json`](../scripts/voice-map.json).
 
 ---
 
