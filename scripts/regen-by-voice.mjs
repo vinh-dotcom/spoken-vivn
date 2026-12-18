@@ -54,20 +54,61 @@ function splitCsvArg(val) {
     .filter(Boolean);
 }
 
+const RETRYABLE_STATUS = new Set([429, 502, 503, 504, 520, 521, 522, 523, 524]);
+const RETRY_DELAYS_MS = [2_000, 4_000, 8_000, 15_000];
+
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
 async function apiPost(endpoint, body, token) {
-  const res = await fetch(`${API_BASE}${endpoint}`, {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${token}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify(body),
-  });
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok) {
-    throw new Error(`HTTP ${res.status}: ${data.error || data.message || JSON.stringify(data)}`);
+  let lastErr;
+  for (let attempt = 0; attempt <= RETRY_DELAYS_MS.length; attempt++) {
+    try {
+      const res = await fetch(`${API_BASE}${endpoint}`, {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${token}`,
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(body),
+      });
+      const rawText = await res.text();
+      let data = {};
+      try {
+        data = rawText ? JSON.parse(rawText) : {};
+      } catch {
+        // Non-JSON response (e.g. Cloudflare HTML 502/504 error page)
+      }
+
+      if (res.ok) return data;
+
+      const detail =
+        data.error ||
+        data.message ||
+        rawText.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 180) ||
+        res.statusText ||
+        "empty response";
+      lastErr = new Error(`HTTP ${res.status}: ${detail}`);
+
+      if (RETRYABLE_STATUS.has(res.status) && attempt < RETRY_DELAYS_MS.length) {
+        const waitMs = RETRY_DELAYS_MS[attempt];
+        console.warn(`  [retry ${attempt + 1}/${RETRY_DELAYS_MS.length}] ${lastErr.message} — waiting ${waitMs / 1000}s...`);
+        await sleep(waitMs);
+        continue;
+      }
+      throw lastErr;
+    } catch (err) {
+      if (err === lastErr) throw err;
+      lastErr = err;
+      if (attempt < RETRY_DELAYS_MS.length) {
+        const waitMs = RETRY_DELAYS_MS[attempt];
+        console.warn(`  [retry ${attempt + 1}/${RETRY_DELAYS_MS.length}] Network error (${err.message}) — waiting ${waitMs / 1000}s...`);
+        await sleep(waitMs);
+        continue;
+      }
+      throw err;
+    }
   }
-  return data;
+  throw lastErr;
 }
 
 function resolveTargetSlots(flags) {
@@ -149,6 +190,11 @@ async function main() {
         const queued = await apiPost("/quests/generate", { filters, label }, token);
         batchId = queued.batchId || "(queued)";
         queuedBatches.push({ slot, state, citVoice, batchId, queued: queued.queued, alreadyQueued: queued.alreadyQueued });
+        console.log(
+          `  [queued] ${slot} (${state}) -> ${queued.queued ?? files} queued${queued.alreadyQueued ? `, ${queued.alreadyQueued} alreadyQueued` : ""} | batchId=${batchId}`,
+        );
+      } else {
+        console.log(`  [found]  ${slot} (${state}) -> ${files} files (${chars.toLocaleString()} chars)`);
       }
 
       rows.push({
