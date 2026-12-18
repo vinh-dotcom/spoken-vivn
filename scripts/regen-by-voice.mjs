@@ -19,6 +19,7 @@
  *   SPOKEN_TOKEN="spk_..." node scripts/regen-by-voice.mjs --slot "orc-male-standard,nightelf-male-official" --yes
  */
 
+import "./load-env.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import process from "node:process";
