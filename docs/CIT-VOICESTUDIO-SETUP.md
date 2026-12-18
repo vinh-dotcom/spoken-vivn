@@ -43,18 +43,25 @@ CIT Voice Studio (VieNeu-TTS v3 Turbo, chạy trên máy bạn)
 
 ## Bước 2: Chạy cầu nối (`cit-voicestudio-bridge.mjs`) và test tạo thử file MP3 tại máy
 
-Mở Terminal trong thư mục repo `spoken-vivn`:
+Mở Terminal / PowerShell **trong đúng thư mục repo `spoken-vivn`** *(xem thêm bản tóm tắt copy-paste nhanh tại [`docs/QUICK-COMMANDS.md`](QUICK-COMMANDS.md))*:
 
-1. Tạo một chuỗi khoá bảo mật bất kỳ (dùng chung cho cầu nối và trang Profile của `spoken.quest`):
+1. Đặt khoá bảo mật `BRIDGE_API_KEY` (dùng chung cho cầu nối và trang Profile của `spoken.quest`; nên lưu cố định để lần sau không phải đổi lại) và khởi động cầu nối tại `http://127.0.0.1:8010`:
+
+   **macOS / Linux:**
    ```bash
    export BRIDGE_API_KEY="$(openssl rand -hex 24)"
    echo "Lưu lại khoá này để dán vào spoken.quest: $BRIDGE_API_KEY"
-   ```
-2. Khởi động cầu nối (mặc định lắng nghe tại `http://127.0.0.1:8010`):
-   ```bash
    node scripts/cit-voicestudio-bridge.mjs
    ```
-3. Mở một cửa sổ Terminal thứ 2 và kiểm tra 3 lệnh test cục bộ:
+
+   **Windows (PowerShell):**
+   ```powershell
+   $env:BRIDGE_API_KEY = (node -e "console.log(require('crypto').randomBytes(24).toString('hex'))")
+   Write-Host "Lưu lại khoá này để dán vào spoken.quest: $env:BRIDGE_API_KEY"
+   node scripts/cit-voicestudio-bridge.mjs
+   ```
+
+2. Mở một cửa sổ Terminal thứ 2 và kiểm tra 3 lệnh test cục bộ *(trên Windows PowerShell thay `curl` bằng `curl.exe` và `$BRIDGE_API_KEY` bằng `$env:BRIDGE_API_KEY`)*:
    ```bash
    # 1) Kiểm tra kết nối giữa cầu nối và CIT Voice Studio
    curl http://127.0.0.1:8010/health

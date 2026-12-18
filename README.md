@@ -1,6 +1,30 @@
 # spoken-vivn
 
-Công cụ đồng bộ bản dịch tiếng Việt từ **Viet Craft** (`viVN-vietcraft/*.csv`) lên nền tảng **spoken.quest** thông qua Spoken Text API v1.
+Công cụ đồng bộ bản dịch tiếng Việt từ **Viet Craft** (`viVN-vietcraft/*.csv`) và tạo giọng đọc tiếng Việt qua **CIT Voice Studio** cho nền tảng **spoken.quest**.
+
+> **Sổ tay lệnh nhanh (Windows PowerShell & macOS/Linux):** xem [`docs/QUICK-COMMANDS.md`](docs/QUICK-COMMANDS.md) để copy–paste nhanh các lệnh kết nối CIT ↔ Spoken, tạo lại audio khi đổi giọng và đồng bộ bản dịch.
+
+## Kết nối nhanh CIT Voice Studio ↔ Spoken (hàng ngày)
+
+Mở ứng dụng **CIT Voice Studio** trước, `cd` vào thư mục `spoken-vivn`, sau đó chạy 2 cửa sổ:
+
+- **Cửa sổ 1 — Cầu nối (Windows PowerShell):**
+  ```powershell
+  git pull
+  $env:BRIDGE_API_KEY = "DAN_KEY_CUA_BAN_VAO_DAY"
+  node scripts/cit-voicestudio-bridge.mjs
+  ```
+- **Cửa sổ 1 — Cầu nối (macOS / Linux):**
+  ```bash
+  git pull
+  export BRIDGE_API_KEY="DAN_KEY_CUA_BAN_VAO_DAY"
+  node scripts/cit-voicestudio-bridge.mjs
+  ```
+- **Cửa sổ 2 — Cloudflare Tunnel (cả Windows & macOS/Linux):**
+  ```bash
+  cloudflared tunnel --url http://127.0.0.1:8010
+  ```
+- Copy link `https://....trycloudflare.com` dán vào **`https://spoken.quest/profile`** → mục **VoiceStudio** (**API Key** = `BRIDGE_API_KEY`, **Model** = `vieneu-v3-turbo`, **Concurrency** = `1`) → **Save**.
 
 ## Yêu cầu
 
