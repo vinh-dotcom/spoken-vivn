@@ -2,209 +2,1264 @@
   "lang": "viVN",
   "description": "Từ điển phát âm tên riêng World of Warcraft (Classic/Forever) tối ưu cho giọng tiếng Việt VieNeu-TTS v3 Turbo trên spoken.quest.",
   "items": [
-    { "grapheme": "Zephras", "alias": "dép rát", "confidence": "high", "note": "Zephras Isle (WoW Forever)" },
-    { "grapheme": "Al'Aketh", "alias": "an a két", "confidence": "high", "note": "Al'Aketh (WoW Forever)" },
-    { "grapheme": "Valanaar", "alias": "va la na", "confidence": "high", "note": "Valanaar (WoW Forever)" },
-    { "grapheme": "Valthalak", "alias": "van tha lắc", "confidence": "high", "note": "Lord Valthalak" },
-    { "grapheme": "Skybourne", "alias": "cai bon", "confidence": "check", "note": "Skybourne Elf (WoW Forever)" },
-    { "grapheme": "Isle", "alias": "ai ồ", "confidence": "high", "note": "Zephras Isle, Alcaz Isle..." },
-
-    { "grapheme": "Azeroth", "alias": "a dơ rót", "confidence": "high", "note": "Thế giới Azeroth" },
-    { "grapheme": "Kalimdor", "alias": "ca lim đo", "confidence": "high", "note": "Lục địa Kalimdor" },
-    { "grapheme": "Lordaeron", "alias": "lo đe rôn", "confidence": "high", "note": "Vương quốc Lordaeron" },
-    { "grapheme": "Horde", "alias": "hoóc", "confidence": "high", "note": "Phe Horde" },
-    { "grapheme": "Alliance", "alias": "ơ lai ần", "confidence": "high", "note": "Phe Alliance" },
-    { "grapheme": "Scourge", "alias": "sơ cớt", "confidence": "high", "note": "Đạo quân Scourge" },
-    { "grapheme": "Forsaken", "alias": "pho sây cần", "confidence": "high", "note": "Tộc Forsaken" },
-    { "grapheme": "Cenarion", "alias": "sê na ri ồn", "confidence": "high", "note": "Cenarion Circle" },
-    { "grapheme": "Argent", "alias": "a gần", "confidence": "high", "note": "Argent Dawn" },
-    { "grapheme": "Scarlet", "alias": "ca lét", "confidence": "high", "note": "Scarlet Crusade" },
-    { "grapheme": "Defias", "alias": "đê phi át", "confidence": "high", "note": "Defias Brotherhood" },
-    { "grapheme": "Syndicate", "alias": "xin đi kết", "confidence": "high", "note": "Syndicate" },
-    { "grapheme": "Kirin", "alias": "ki rin", "confidence": "high", "note": "Kirin Tor" },
-    { "grapheme": "Twilight", "alias": "toai lai", "confidence": "high", "note": "Twilight's Hammer" },
-    { "grapheme": "Warsong", "alias": "woa song", "confidence": "check", "note": "Warsong Gulch" },
-    { "grapheme": "Gulch", "alias": "gân chờ", "confidence": "check", "note": "Warsong Gulch" },
-    { "grapheme": "Stormpike", "alias": "toom pai", "confidence": "check", "note": "Stormpike Guard" },
-    { "grapheme": "Frostwolf", "alias": "phờ rót guốc", "confidence": "check", "note": "Frostwolf Clan" },
-    { "grapheme": "Darkspear", "alias": "đác pia", "confidence": "high", "note": "Bộ tộc Darkspear" },
-    { "grapheme": "Zandalar", "alias": "dan đa la", "confidence": "high", "note": "Đế chế Zandalar" },
-    { "grapheme": "Timbermaw", "alias": "tim bơ mo", "confidence": "high", "note": "Timbermaw Hold" },
-    { "grapheme": "Dragonmaw", "alias": "đờ ra gân mo", "confidence": "check", "note": "Dragonmaw Clan" },
-    { "grapheme": "Wildhammer", "alias": "goai ham mơ", "confidence": "check", "note": "Wildhammer Clan" },
-    { "grapheme": "Bronzebeard", "alias": "bờ ron bia", "confidence": "check", "note": "Bronzebeard" },
-    { "grapheme": "Bloodhoof", "alias": "bờ lát húp", "confidence": "check", "note": "Bloodhoof" },
-    { "grapheme": "Runetotem", "alias": "run tô tem", "confidence": "high", "note": "Runetotem" },
-    { "grapheme": "Magram", "alias": "ma gờ ram", "confidence": "high", "note": "Magram Clan" },
-    { "grapheme": "Gelkis", "alias": "ghen kít", "confidence": "high", "note": "Gelkis Clan" },
-    { "grapheme": "Kolkar", "alias": "côn ca", "confidence": "high", "note": "Kolkar Clan" },
-    { "grapheme": "Kaldorei", "alias": "can đo rây", "confidence": "high", "note": "Kaldorei (Night Elf)" },
-    { "grapheme": "Highborne", "alias": "hai bon", "confidence": "high", "note": "Highborne" },
-    { "grapheme": "Shen'dorei", "alias": "sen đo rây", "confidence": "high", "note": "Shen'dorei" },
-    { "grapheme": "Shen'dralar", "alias": "sen đờ ra la", "confidence": "high", "note": "Shen'dralar" },
-    { "grapheme": "Shen'dar", "alias": "sen đa", "confidence": "high", "note": "Shen'dar" },
-    { "grapheme": "Kor'kron", "alias": "co cờ rôn", "confidence": "high", "note": "Kor'kron" },
-
-    { "grapheme": "Stormwind", "alias": "toom uyn", "confidence": "check", "note": "Thành Stormwind" },
-    { "grapheme": "Orgrimmar", "alias": "oóc ghim ma", "confidence": "high", "note": "Thành Orgrimmar" },
-    { "grapheme": "Ironforge", "alias": "ai ần phoóc", "confidence": "high", "note": "Thành Ironforge" },
-    { "grapheme": "Undercity", "alias": "ăn đơ xi ti", "confidence": "high", "note": "Thành Undercity" },
-    { "grapheme": "Darnassus", "alias": "đa na xớt", "confidence": "high", "note": "Thành Darnassus" },
-    { "grapheme": "Dalaran", "alias": "đa la ran", "confidence": "high", "note": "Thành Dalaran" },
-    { "grapheme": "Theramore", "alias": "thê ra mo", "confidence": "high", "note": "Thành Theramore" },
-    { "grapheme": "Gnomeregan", "alias": "nô mơ rê gần", "confidence": "high", "note": "Thành Gnomeregan" },
-    { "grapheme": "Gadgetzan", "alias": "ga dét dan", "confidence": "high", "note": "Thị trấn Gadgetzan" },
-    { "grapheme": "Auberdine", "alias": "o bơ đin", "confidence": "high", "note": "Auberdine" },
-    { "grapheme": "Ratchet", "alias": "rát chét", "confidence": "high", "note": "Cảng Ratchet" },
-    { "grapheme": "Crossroads", "alias": "cờ rót rốt", "confidence": "check", "note": "The Crossroads" },
-    { "grapheme": "Menethil", "alias": "mê nê thiu", "confidence": "high", "note": "Menethil Harbor" },
-    { "grapheme": "Stromgarde", "alias": "tôm gát", "confidence": "check", "note": "Stromgarde Keep" },
-    { "grapheme": "Andorhal", "alias": "an đo han", "confidence": "high", "note": "Andorhal" },
-    { "grapheme": "Arathor", "alias": "a ra tho", "confidence": "high", "note": "Arathor" },
-    { "grapheme": "Brill", "alias": "bờ riu", "confidence": "high", "note": "Thị trấn Brill" },
-    { "grapheme": "Darkshire", "alias": "đác sai ơ", "confidence": "high", "note": "Darkshire" },
-    { "grapheme": "Lakeshire", "alias": "lếch sai ơ", "confidence": "high", "note": "Lakeshire" },
-    { "grapheme": "Darrowshire", "alias": "đa râu sai ơ", "confidence": "high", "note": "Darrowshire" },
-    { "grapheme": "Southshore", "alias": "sao so", "confidence": "high", "note": "Southshore" },
-    { "grapheme": "Northshire", "alias": "nót sai ơ", "confidence": "high", "note": "Northshire Abbey" },
-    { "grapheme": "Goldshire", "alias": "gôn sai ơ", "confidence": "high", "note": "Goldshire" },
-    { "grapheme": "Kharanos", "alias": "ca ra nốt", "confidence": "high", "note": "Kharanos" },
-    { "grapheme": "Astranaar", "alias": "át tra na", "confidence": "high", "note": "Astranaar" },
-    { "grapheme": "Kargath", "alias": "ca gát", "confidence": "high", "note": "Kargath" },
-    { "grapheme": "Grom'gol", "alias": "gờ rôm gôn", "confidence": "high", "note": "Grom'gol Base Camp" },
-    { "grapheme": "Sen'jin", "alias": "sen din", "confidence": "high", "note": "Sen'jin Village" },
-    { "grapheme": "Rut'theran", "alias": "rút thê ran", "confidence": "high", "note": "Rut'theran Village" },
-
-    { "grapheme": "Elwynn", "alias": "eo uyn", "confidence": "high", "note": "Elwynn Forest" },
-    { "grapheme": "Durotar", "alias": "đu rô ta", "confidence": "high", "note": "Durotar" },
-    { "grapheme": "Mulgore", "alias": "mun go", "confidence": "high", "note": "Mulgore" },
-    { "grapheme": "Teldrassil", "alias": "teo đờ ra xiu", "confidence": "high", "note": "Teldrassil" },
-    { "grapheme": "Tirisfal", "alias": "ti rít phan", "confidence": "high", "note": "Tirisfal Glades" },
-    { "grapheme": "Glades", "alias": "gờ lết", "confidence": "high", "note": "Tirisfal Glades" },
-    { "grapheme": "Morogh", "alias": "mô rốc", "confidence": "high", "note": "Dun Morogh" },
-    { "grapheme": "Modan", "alias": "mô đan", "confidence": "high", "note": "Loch Modan" },
-    { "grapheme": "Loch", "alias": "lốc", "confidence": "high", "note": "Loch Modan" },
-    { "grapheme": "Westfall", "alias": "uét phôn", "confidence": "high", "note": "Westfall" },
-    { "grapheme": "Redridge", "alias": "rét rít", "confidence": "high", "note": "Redridge Mountains" },
-    { "grapheme": "Duskwood", "alias": "đắt út", "confidence": "check", "note": "Duskwood" },
-    { "grapheme": "Barrens", "alias": "ba rần", "confidence": "high", "note": "The Barrens" },
-    { "grapheme": "Ashenvale", "alias": "a sần vêu", "confidence": "high", "note": "Ashenvale" },
-    { "grapheme": "Darkshore", "alias": "đác so", "confidence": "high", "note": "Darkshore" },
-    { "grapheme": "Silverpine", "alias": "xiu vơ pai", "confidence": "high", "note": "Silverpine Forest" },
-    { "grapheme": "Hillsbrad", "alias": "hiu bờ rát", "confidence": "high", "note": "Hillsbrad Foothills" },
-    { "grapheme": "Arathi", "alias": "a ra thi", "confidence": "high", "note": "Arathi Highlands / Basin" },
-    { "grapheme": "Alterac", "alias": "an tơ rắc", "confidence": "high", "note": "Alterac Valley" },
-    { "grapheme": "Wetlands", "alias": "uét len", "confidence": "high", "note": "Wetlands" },
-    { "grapheme": "Badlands", "alias": "bát len", "confidence": "high", "note": "Badlands" },
-    { "grapheme": "Hinterlands", "alias": "hin tơ len", "confidence": "high", "note": "The Hinterlands" },
-    { "grapheme": "Plaguelands", "alias": "pờ lếch len", "confidence": "high", "note": "Eastern/Western Plaguelands" },
-    { "grapheme": "Stonetalon", "alias": "tôn ta lơn", "confidence": "check", "note": "Stonetalon Mountains" },
-    { "grapheme": "Desolace", "alias": "đê xô lết", "confidence": "high", "note": "Desolace" },
-    { "grapheme": "Feralas", "alias": "phê ra lát", "confidence": "high", "note": "Feralas" },
-    { "grapheme": "Stranglethorn", "alias": "tờ rang gồ thon", "confidence": "check", "note": "Stranglethorn Vale" },
-    { "grapheme": "Tanaris", "alias": "ta na rít", "confidence": "high", "note": "Tanaris" },
-    { "grapheme": "Azshara", "alias": "át sa ra", "confidence": "high", "note": "Azshara" },
-    { "grapheme": "Felwood", "alias": "pheo út", "confidence": "check", "note": "Felwood" },
-    { "grapheme": "Winterspring", "alias": "uyn tơ pờ ring", "confidence": "check", "note": "Winterspring" },
-    { "grapheme": "Moonglade", "alias": "mun gờ lết", "confidence": "high", "note": "Moonglade" },
-    { "grapheme": "Silithus", "alias": "xi li thớt", "confidence": "high", "note": "Silithus" },
-    { "grapheme": "Hyjal", "alias": "hai dan", "confidence": "high", "note": "Mount Hyjal" },
-    { "grapheme": "Un'Goro", "alias": "un gô rô", "confidence": "high", "note": "Un'Goro Crater" },
-    { "grapheme": "Dustwallow", "alias": "đắt goa lâu", "confidence": "check", "note": "Dustwallow Marsh" },
-    { "grapheme": "Zoram", "alias": "dô ram", "confidence": "high", "note": "Zoram Strand" },
-    { "grapheme": "Chasm", "alias": "ca dầm", "confidence": "high", "note": "Ragefire Chasm / Gaping Chasm" },
-    { "grapheme": "Quay", "alias": "ki", "confidence": "high", "note": "Bến cảng (Quay)" },
-    { "grapheme": "Quel'Thalas", "alias": "quen tha lát", "confidence": "high", "note": "Quel'Thalas" },
-    { "grapheme": "Eldre'Thalas", "alias": "eo đờ rê tha lát", "confidence": "high", "note": "Eldre'Thalas" },
-
-    { "grapheme": "Ahn'Qiraj", "alias": "an ki rát", "confidence": "high", "note": "Ahn'Qiraj" },
-    { "grapheme": "Qiraji", "alias": "ki ra gi", "confidence": "high", "note": "Chủng tộc Qiraji" },
-    { "grapheme": "Zul'Gurub", "alias": "dun gu rúp", "confidence": "high", "note": "Zul'Gurub" },
-    { "grapheme": "Zul'Farrak", "alias": "dun pha rắc", "confidence": "high", "note": "Zul'Farrak" },
-    { "grapheme": "Atal'Hakkar", "alias": "a tan hắc ca", "confidence": "high", "note": "Temple of Atal'Hakkar" },
-    { "grapheme": "Atal'ai", "alias": "a ta lai", "confidence": "high", "note": "Atal'ai" },
-    { "grapheme": "Naxxramas", "alias": "nắc ra mát", "confidence": "high", "note": "Naxxramas" },
-    { "grapheme": "Scholomance", "alias": "cô lô men", "confidence": "high", "note": "Scholomance" },
-    { "grapheme": "Stratholme", "alias": "tờ rát hôm", "confidence": "check", "note": "Stratholme" },
-    { "grapheme": "Uldaman", "alias": "un đa man", "confidence": "high", "note": "Uldaman" },
-    { "grapheme": "Maraudon", "alias": "ma rau đôn", "confidence": "high", "note": "Maraudon" },
-    { "grapheme": "Razorfen", "alias": "rây dơ phen", "confidence": "high", "note": "Razorfen Kraul/Downs" },
-    { "grapheme": "Blackfathom", "alias": "bờ lách pha thầm", "confidence": "high", "note": "Blackfathom Deeps" },
-    { "grapheme": "Blackrock", "alias": "bờ lách róc", "confidence": "high", "note": "Blackrock Spire/Depths" },
-    { "grapheme": "Deadmines", "alias": "đét mai", "confidence": "high", "note": "The Deadmines" },
-    { "grapheme": "Shadowfang", "alias": "sa đâu phăng", "confidence": "high", "note": "Shadowfang Keep" },
-
-    { "grapheme": "Orc", "alias": "oóc", "confidence": "high", "note": "Chủng tộc Orc" },
-    { "grapheme": "Dwarf", "alias": "đoáp", "confidence": "high", "note": "Chủng tộc Dwarf" },
-    { "grapheme": "Gnome", "alias": "nôm", "confidence": "high", "note": "Chủng tộc Gnome" },
-    { "grapheme": "Elf", "alias": "eo", "confidence": "high", "note": "Chủng tộc Elf" },
-    { "grapheme": "Tauren", "alias": "tau rần", "confidence": "high", "note": "Chủng tộc Tauren" },
-    { "grapheme": "Troll", "alias": "trôn", "confidence": "high", "note": "Chủng tộc Troll" },
-    { "grapheme": "Goblin", "alias": "góp lin", "confidence": "high", "note": "Chủng tộc Goblin" },
-    { "grapheme": "Undead", "alias": "ăn đét", "confidence": "high", "note": "Chủng tộc Undead" },
-    { "grapheme": "Ogre", "alias": "âu gơ", "confidence": "high", "note": "Quái Ogre" },
-    { "grapheme": "Gnoll", "alias": "nôn", "confidence": "high", "note": "Quái Gnoll" },
-    { "grapheme": "Kobold", "alias": "cô bôn", "confidence": "high", "note": "Quái Kobold" },
-    { "grapheme": "Murloc", "alias": "mơ lốc", "confidence": "high", "note": "Quái Murloc" },
-    { "grapheme": "Furbolg", "alias": "phơ bốc", "confidence": "high", "note": "Quái Furbolg" },
-    { "grapheme": "Quilboar", "alias": "quiu bo", "confidence": "high", "note": "Quái Quilboar" },
-    { "grapheme": "Trogg", "alias": "tróc", "confidence": "high", "note": "Quái Trogg" },
-    { "grapheme": "Worgen", "alias": "uoóc gần", "confidence": "high", "note": "Người sói Worgen" },
-    { "grapheme": "Satyr", "alias": "sa tia", "confidence": "high", "note": "Quỷ Satyr" },
-    { "grapheme": "Dryad", "alias": "đờ rai át", "confidence": "high", "note": "Tinh linh Dryad" },
-    { "grapheme": "Centaur", "alias": "sen to", "confidence": "high", "note": "Nhân mã Centaur" },
-    { "grapheme": "Nathrezim", "alias": "na thê dim", "confidence": "high", "note": "Chúa quỷ Nathrezim" },
-    { "grapheme": "Harpy", "alias": "ha pi", "confidence": "high", "note": "Yêu nữ Harpy" },
-    { "grapheme": "Wildkin", "alias": "goai kin", "confidence": "high", "note": "Wildkin" },
-
-    { "grapheme": "Druid", "alias": "đờ rui", "confidence": "high", "note": "Class Druid" },
-    { "grapheme": "Shaman", "alias": "sa man", "confidence": "high", "note": "Class Shaman" },
-    { "grapheme": "Paladin", "alias": "pa la đin", "confidence": "high", "note": "Class Paladin" },
-    { "grapheme": "Warlock", "alias": "woa lốc", "confidence": "high", "note": "Class Warlock" },
-    { "grapheme": "Rogue", "alias": "rốc", "confidence": "high", "note": "Class Rogue" },
-    { "grapheme": "Mage", "alias": "mếch", "confidence": "high", "note": "Class Mage" },
-    { "grapheme": "Priest", "alias": "pờ rít", "confidence": "high", "note": "Class Priest" },
-    { "grapheme": "Priestess", "alias": "pờ rít tét", "confidence": "high", "note": "Nữ tư tế Priestess" },
-    { "grapheme": "Warrior", "alias": "woa ri ơ", "confidence": "high", "note": "Class Warrior" },
-    { "grapheme": "Warchief", "alias": "woa chíp", "confidence": "high", "note": "Tù trưởng Warchief" },
-    { "grapheme": "Apothecary", "alias": "ơ po thê ca ri", "confidence": "high", "note": "Dược sư Apothecary" },
-    { "grapheme": "Arcane", "alias": "a cên", "confidence": "high", "note": "Phép thuật Arcane" },
-    { "grapheme": "Lich", "alias": "lích", "confidence": "high", "note": "Lich King" },
-    { "grapheme": "Mithril", "alias": "mít thriu", "confidence": "high", "note": "Kim loại Mithril" },
-    { "grapheme": "Thorium", "alias": "tho ri ầm", "confidence": "high", "note": "Kim loại Thorium" },
-    { "grapheme": "E'ko", "alias": "ê cô", "confidence": "high", "note": "Winterfall E'ko" },
-
-    { "grapheme": "Elune", "alias": "ê lun", "confidence": "high", "note": "Nữ thần Elune" },
-    { "grapheme": "Thrall", "alias": "thờ ron", "confidence": "high", "note": "Warchief Thrall" },
-    { "grapheme": "Sylvanas", "alias": "xiu va nát", "confidence": "high", "note": "Sylvanas Windrunner" },
-    { "grapheme": "Arthas", "alias": "a thát", "confidence": "high", "note": "Arthas" },
-    { "grapheme": "Jaina", "alias": "giây na", "confidence": "high", "note": "Jaina Proudmoore" },
-    { "grapheme": "Tyrande", "alias": "ti ran đơ", "confidence": "high", "note": "Tyrande Whisperwind" },
-    { "grapheme": "Malfurion", "alias": "man phu ri ồn", "confidence": "high", "note": "Malfurion" },
-    { "grapheme": "Cenarius", "alias": "sê na ri ớt", "confidence": "high", "note": "Cenarius" },
-    { "grapheme": "Illidan", "alias": "i li đan", "confidence": "high", "note": "Illidan" },
-    { "grapheme": "Onyxia", "alias": "ô ních xi a", "confidence": "high", "note": "Onyxia" },
-    { "grapheme": "Ragnaros", "alias": "rác na rót", "confidence": "high", "note": "Ragnaros" },
-    { "grapheme": "Nefarian", "alias": "nê pha ri ần", "confidence": "high", "note": "Nefarian" },
-    { "grapheme": "C'Thun", "alias": "cơ thun", "confidence": "high", "note": "Cổ thần C'Thun" },
-    { "grapheme": "Kel'Thuzad", "alias": "keo thu dát", "confidence": "high", "note": "Kel'Thuzad" },
-    { "grapheme": "Hakkar", "alias": "hắc ca", "confidence": "high", "note": "Hakkar" },
-    { "grapheme": "Hakkari", "alias": "hắc ca ri", "confidence": "high", "note": "Hakkari" },
-    { "grapheme": "Arugal", "alias": "a ru gan", "confidence": "high", "note": "Archmage Arugal" },
-    { "grapheme": "Varimathras", "alias": "va ri ma thờ rát", "confidence": "high", "note": "Varimathras" },
-    { "grapheme": "VanCleef", "alias": "van cờ líp", "confidence": "high", "note": "Edwin VanCleef" },
-    { "grapheme": "Al'Akir", "alias": "an a kia", "confidence": "high", "note": "Al'Akir" },
-    { "grapheme": "An'she", "alias": "an sê", "confidence": "high", "note": "Thần Mặt Trời An'she" },
-    { "grapheme": "Aku'mai", "alias": "a cu mai", "confidence": "high", "note": "Aku'mai" },
-    { "grapheme": "Mau'ari", "alias": "mau a ri", "confidence": "high", "note": "Witch Doctor Mau'ari" },
-    { "grapheme": "Lar'korwi", "alias": "la co uy", "confidence": "high", "note": "Lar'korwi" },
-    { "grapheme": "Mok'Morokk", "alias": "mốc mô róc", "confidence": "high", "note": "Mok'Morokk" },
-    { "grapheme": "Throm'ka", "alias": "thờ rôm ca", "confidence": "high", "note": "Lời chào Orc Throm'ka" },
-    { "grapheme": "Lok'tar", "alias": "lốc ta", "confidence": "high", "note": "Lời hô Orc Lok'tar" },
-    { "grapheme": "Stalvan", "alias": "tan van", "confidence": "high", "note": "Stalvan Mistmantle" },
-    { "grapheme": "Anthion", "alias": "an thi ồn", "confidence": "high", "note": "Anthion Harmon" },
-    { "grapheme": "Raene", "alias": "rây nơ", "confidence": "high", "note": "Raene Wolfrunner" },
-    { "grapheme": "Gazlowe", "alias": "gát lâu", "confidence": "high", "note": "Gazlowe" },
-    { "grapheme": "Chromie", "alias": "cờ rô mi", "confidence": "high", "note": "Chromie" }
+    {
+      "grapheme": "Zephras",
+      "alias": "dép rát",
+      "confidence": "high",
+      "note": "Zephras Isle (WoW Forever)"
+    },
+    {
+      "grapheme": "Al'Aketh",
+      "alias": "an a két",
+      "confidence": "high",
+      "note": "Al'Aketh (WoW Forever)"
+    },
+    {
+      "grapheme": "Valanaar",
+      "alias": "va la na",
+      "confidence": "high",
+      "note": "Valanaar (WoW Forever)"
+    },
+    {
+      "grapheme": "Valthalak",
+      "alias": "van tha lắc",
+      "confidence": "high",
+      "note": "Lord Valthalak"
+    },
+    {
+      "grapheme": "Skybourne",
+      "alias": "cai bon",
+      "confidence": "check",
+      "note": "Skybourne Elf (WoW Forever)",
+      "disabled": true
+    },
+    {
+      "grapheme": "Isle",
+      "alias": "ai ồ",
+      "confidence": "high",
+      "note": "Zephras Isle, Alcaz Isle...",
+      "disabled": true
+    },
+    {
+      "grapheme": "Azeroth",
+      "alias": "a dơ rót",
+      "confidence": "high",
+      "note": "Thế giới Azeroth"
+    },
+    {
+      "grapheme": "Kalimdor",
+      "alias": "ca lim đo",
+      "confidence": "high",
+      "note": "Lục địa Kalimdor"
+    },
+    {
+      "grapheme": "Lordaeron",
+      "alias": "lo đe rôn",
+      "confidence": "high",
+      "note": "Vương quốc Lordaeron"
+    },
+    {
+      "grapheme": "Horde",
+      "alias": "hoóc",
+      "confidence": "high",
+      "note": "Phe Horde",
+      "disabled": true
+    },
+    {
+      "grapheme": "Alliance",
+      "alias": "ơ lai ần",
+      "confidence": "high",
+      "note": "Phe Alliance",
+      "disabled": true
+    },
+    {
+      "grapheme": "Scourge",
+      "alias": "sơ cớt",
+      "confidence": "high",
+      "note": "Đạo quân Scourge",
+      "disabled": true
+    },
+    {
+      "grapheme": "Forsaken",
+      "alias": "pho sây cần",
+      "confidence": "high",
+      "note": "Tộc Forsaken",
+      "disabled": true
+    },
+    {
+      "grapheme": "Cenarion",
+      "alias": "sê na ri ồn",
+      "confidence": "high",
+      "note": "Cenarion Circle"
+    },
+    {
+      "grapheme": "Argent",
+      "alias": "a gần",
+      "confidence": "high",
+      "note": "Argent Dawn",
+      "disabled": true
+    },
+    {
+      "grapheme": "Scarlet",
+      "alias": "ca lét",
+      "confidence": "high",
+      "note": "Scarlet Crusade",
+      "disabled": true
+    },
+    {
+      "grapheme": "Defias",
+      "alias": "đê phi át",
+      "confidence": "high",
+      "note": "Defias Brotherhood"
+    },
+    {
+      "grapheme": "Syndicate",
+      "alias": "xin đi kết",
+      "confidence": "high",
+      "note": "Syndicate",
+      "disabled": true
+    },
+    {
+      "grapheme": "Kirin",
+      "alias": "ki rin",
+      "confidence": "high",
+      "note": "Kirin Tor"
+    },
+    {
+      "grapheme": "Twilight",
+      "alias": "toai lai",
+      "confidence": "high",
+      "note": "Twilight's Hammer",
+      "disabled": true
+    },
+    {
+      "grapheme": "Warsong",
+      "alias": "woa song",
+      "confidence": "check",
+      "note": "Warsong Gulch",
+      "disabled": true
+    },
+    {
+      "grapheme": "Gulch",
+      "alias": "gân chờ",
+      "confidence": "check",
+      "note": "Warsong Gulch",
+      "disabled": true
+    },
+    {
+      "grapheme": "Stormpike",
+      "alias": "toom pai",
+      "confidence": "check",
+      "note": "Stormpike Guard",
+      "disabled": true
+    },
+    {
+      "grapheme": "Frostwolf",
+      "alias": "phờ rót guốc",
+      "confidence": "check",
+      "note": "Frostwolf Clan",
+      "disabled": true
+    },
+    {
+      "grapheme": "Darkspear",
+      "alias": "đác pia",
+      "confidence": "high",
+      "note": "Bộ tộc Darkspear",
+      "disabled": true
+    },
+    {
+      "grapheme": "Zandalar",
+      "alias": "dan đa la",
+      "confidence": "high",
+      "note": "Đế chế Zandalar"
+    },
+    {
+      "grapheme": "Timbermaw",
+      "alias": "tim bơ mo",
+      "confidence": "high",
+      "note": "Timbermaw Hold"
+    },
+    {
+      "grapheme": "Dragonmaw",
+      "alias": "đờ ra gân mo",
+      "confidence": "check",
+      "note": "Dragonmaw Clan"
+    },
+    {
+      "grapheme": "Wildhammer",
+      "alias": "goai ham mơ",
+      "confidence": "check",
+      "note": "Wildhammer Clan",
+      "disabled": true
+    },
+    {
+      "grapheme": "Bronzebeard",
+      "alias": "bờ ron bia",
+      "confidence": "check",
+      "note": "Bronzebeard",
+      "disabled": true
+    },
+    {
+      "grapheme": "Bloodhoof",
+      "alias": "bờ lát húp",
+      "confidence": "check",
+      "note": "Bloodhoof"
+    },
+    {
+      "grapheme": "Runetotem",
+      "alias": "run tô tem",
+      "confidence": "high",
+      "note": "Runetotem"
+    },
+    {
+      "grapheme": "Magram",
+      "alias": "ma gờ ram",
+      "confidence": "high",
+      "note": "Magram Clan"
+    },
+    {
+      "grapheme": "Gelkis",
+      "alias": "ghen kít",
+      "confidence": "high",
+      "note": "Gelkis Clan"
+    },
+    {
+      "grapheme": "Kolkar",
+      "alias": "côn ca",
+      "confidence": "high",
+      "note": "Kolkar Clan"
+    },
+    {
+      "grapheme": "Kaldorei",
+      "alias": "can đo rây",
+      "confidence": "high",
+      "note": "Kaldorei (Night Elf)"
+    },
+    {
+      "grapheme": "Highborne",
+      "alias": "hai bon",
+      "confidence": "high",
+      "note": "Highborne",
+      "disabled": true
+    },
+    {
+      "grapheme": "Shen'dorei",
+      "alias": "sen đo rây",
+      "confidence": "high",
+      "note": "Shen'dorei"
+    },
+    {
+      "grapheme": "Shen'dralar",
+      "alias": "sen đờ ra la",
+      "confidence": "high",
+      "note": "Shen'dralar"
+    },
+    {
+      "grapheme": "Shen'dar",
+      "alias": "sen đa",
+      "confidence": "high",
+      "note": "Shen'dar"
+    },
+    {
+      "grapheme": "Kor'kron",
+      "alias": "co cờ rôn",
+      "confidence": "high",
+      "note": "Kor'kron"
+    },
+    {
+      "grapheme": "Stormwind",
+      "alias": "toom uyn",
+      "confidence": "check",
+      "note": "Thành Stormwind",
+      "disabled": true
+    },
+    {
+      "grapheme": "Orgrimmar",
+      "alias": "oóc ghim ma",
+      "confidence": "high",
+      "note": "Thành Orgrimmar"
+    },
+    {
+      "grapheme": "Ironforge",
+      "alias": "ai ần phoóc",
+      "confidence": "high",
+      "note": "Thành Ironforge",
+      "disabled": true
+    },
+    {
+      "grapheme": "Undercity",
+      "alias": "ăn đơ xi ti",
+      "confidence": "high",
+      "note": "Thành Undercity",
+      "disabled": true
+    },
+    {
+      "grapheme": "Darnassus",
+      "alias": "đa na xớt",
+      "confidence": "high",
+      "note": "Thành Darnassus"
+    },
+    {
+      "grapheme": "Dalaran",
+      "alias": "đa la ran",
+      "confidence": "high",
+      "note": "Thành Dalaran"
+    },
+    {
+      "grapheme": "Theramore",
+      "alias": "thê ra mo",
+      "confidence": "high",
+      "note": "Thành Theramore"
+    },
+    {
+      "grapheme": "Gnomeregan",
+      "alias": "nô mơ rê gần",
+      "confidence": "high",
+      "note": "Thành Gnomeregan"
+    },
+    {
+      "grapheme": "Gadgetzan",
+      "alias": "ga dét dan",
+      "confidence": "high",
+      "note": "Thị trấn Gadgetzan"
+    },
+    {
+      "grapheme": "Auberdine",
+      "alias": "o bơ đin",
+      "confidence": "high",
+      "note": "Auberdine"
+    },
+    {
+      "grapheme": "Ratchet",
+      "alias": "rát chét",
+      "confidence": "high",
+      "note": "Cảng Ratchet"
+    },
+    {
+      "grapheme": "Crossroads",
+      "alias": "cờ rót rốt",
+      "confidence": "check",
+      "note": "The Crossroads",
+      "disabled": true
+    },
+    {
+      "grapheme": "Menethil",
+      "alias": "mê nê thiu",
+      "confidence": "high",
+      "note": "Menethil Harbor"
+    },
+    {
+      "grapheme": "Stromgarde",
+      "alias": "tôm gát",
+      "confidence": "check",
+      "note": "Stromgarde Keep",
+      "disabled": true
+    },
+    {
+      "grapheme": "Andorhal",
+      "alias": "an đo han",
+      "confidence": "high",
+      "note": "Andorhal"
+    },
+    {
+      "grapheme": "Arathor",
+      "alias": "a ra tho",
+      "confidence": "high",
+      "note": "Arathor"
+    },
+    {
+      "grapheme": "Brill",
+      "alias": "bờ riu",
+      "confidence": "high",
+      "note": "Thị trấn Brill"
+    },
+    {
+      "grapheme": "Darkshire",
+      "alias": "đác sai ơ",
+      "confidence": "high",
+      "note": "Darkshire",
+      "disabled": true
+    },
+    {
+      "grapheme": "Lakeshire",
+      "alias": "lếch sai ơ",
+      "confidence": "high",
+      "note": "Lakeshire",
+      "disabled": true
+    },
+    {
+      "grapheme": "Darrowshire",
+      "alias": "đa râu sai ơ",
+      "confidence": "high",
+      "note": "Darrowshire"
+    },
+    {
+      "grapheme": "Southshore",
+      "alias": "sao so",
+      "confidence": "high",
+      "note": "Southshore",
+      "disabled": true
+    },
+    {
+      "grapheme": "Northshire",
+      "alias": "nót sai ơ",
+      "confidence": "high",
+      "note": "Northshire Abbey"
+    },
+    {
+      "grapheme": "Goldshire",
+      "alias": "gôn sai ơ",
+      "confidence": "high",
+      "note": "Goldshire",
+      "disabled": true
+    },
+    {
+      "grapheme": "Kharanos",
+      "alias": "ca ra nốt",
+      "confidence": "high",
+      "note": "Kharanos"
+    },
+    {
+      "grapheme": "Astranaar",
+      "alias": "át tra na",
+      "confidence": "high",
+      "note": "Astranaar"
+    },
+    {
+      "grapheme": "Kargath",
+      "alias": "ca gát",
+      "confidence": "high",
+      "note": "Kargath"
+    },
+    {
+      "grapheme": "Grom'gol",
+      "alias": "gờ rôm gôn",
+      "confidence": "high",
+      "note": "Grom'gol Base Camp"
+    },
+    {
+      "grapheme": "Sen'jin",
+      "alias": "sen din",
+      "confidence": "high",
+      "note": "Sen'jin Village"
+    },
+    {
+      "grapheme": "Rut'theran",
+      "alias": "rút thê ran",
+      "confidence": "high",
+      "note": "Rut'theran Village"
+    },
+    {
+      "grapheme": "Elwynn",
+      "alias": "eo uyn",
+      "confidence": "high",
+      "note": "Elwynn Forest"
+    },
+    {
+      "grapheme": "Durotar",
+      "alias": "đu rô ta",
+      "confidence": "high",
+      "note": "Durotar"
+    },
+    {
+      "grapheme": "Mulgore",
+      "alias": "mun go",
+      "confidence": "high",
+      "note": "Mulgore"
+    },
+    {
+      "grapheme": "Teldrassil",
+      "alias": "teo đờ ra xiu",
+      "confidence": "high",
+      "note": "Teldrassil"
+    },
+    {
+      "grapheme": "Tirisfal",
+      "alias": "ti rít phan",
+      "confidence": "high",
+      "note": "Tirisfal Glades"
+    },
+    {
+      "grapheme": "Glades",
+      "alias": "gờ lết",
+      "confidence": "high",
+      "note": "Tirisfal Glades"
+    },
+    {
+      "grapheme": "Morogh",
+      "alias": "mô rốc",
+      "confidence": "high",
+      "note": "Dun Morogh"
+    },
+    {
+      "grapheme": "Modan",
+      "alias": "mô đan",
+      "confidence": "high",
+      "note": "Loch Modan"
+    },
+    {
+      "grapheme": "Loch",
+      "alias": "lốc",
+      "confidence": "high",
+      "note": "Loch Modan",
+      "disabled": true
+    },
+    {
+      "grapheme": "Westfall",
+      "alias": "uét phôn",
+      "confidence": "high",
+      "note": "Westfall",
+      "disabled": true
+    },
+    {
+      "grapheme": "Redridge",
+      "alias": "rét rít",
+      "confidence": "high",
+      "note": "Redridge Mountains"
+    },
+    {
+      "grapheme": "Duskwood",
+      "alias": "đắt út",
+      "confidence": "check",
+      "note": "Duskwood",
+      "disabled": true
+    },
+    {
+      "grapheme": "Barrens",
+      "alias": "ba rần",
+      "confidence": "high",
+      "note": "The Barrens",
+      "disabled": true
+    },
+    {
+      "grapheme": "Ashenvale",
+      "alias": "a sần vêu",
+      "confidence": "high",
+      "note": "Ashenvale"
+    },
+    {
+      "grapheme": "Darkshore",
+      "alias": "đác so",
+      "confidence": "high",
+      "note": "Darkshore",
+      "disabled": true
+    },
+    {
+      "grapheme": "Silverpine",
+      "alias": "xiu vơ pai",
+      "confidence": "high",
+      "note": "Silverpine Forest"
+    },
+    {
+      "grapheme": "Hillsbrad",
+      "alias": "hiu bờ rát",
+      "confidence": "high",
+      "note": "Hillsbrad Foothills"
+    },
+    {
+      "grapheme": "Arathi",
+      "alias": "a ra thi",
+      "confidence": "high",
+      "note": "Arathi Highlands / Basin"
+    },
+    {
+      "grapheme": "Alterac",
+      "alias": "an tơ rắc",
+      "confidence": "high",
+      "note": "Alterac Valley"
+    },
+    {
+      "grapheme": "Wetlands",
+      "alias": "uét len",
+      "confidence": "high",
+      "note": "Wetlands",
+      "disabled": true
+    },
+    {
+      "grapheme": "Badlands",
+      "alias": "bát len",
+      "confidence": "high",
+      "note": "Badlands",
+      "disabled": true
+    },
+    {
+      "grapheme": "Hinterlands",
+      "alias": "hin tơ len",
+      "confidence": "high",
+      "note": "The Hinterlands",
+      "disabled": true
+    },
+    {
+      "grapheme": "Plaguelands",
+      "alias": "pờ lếch len",
+      "confidence": "high",
+      "note": "Eastern/Western Plaguelands"
+    },
+    {
+      "grapheme": "Stonetalon",
+      "alias": "tôn ta lơn",
+      "confidence": "check",
+      "note": "Stonetalon Mountains",
+      "disabled": true
+    },
+    {
+      "grapheme": "Desolace",
+      "alias": "đê xô lết",
+      "confidence": "high",
+      "note": "Desolace",
+      "disabled": true
+    },
+    {
+      "grapheme": "Feralas",
+      "alias": "phê ra lát",
+      "confidence": "high",
+      "note": "Feralas"
+    },
+    {
+      "grapheme": "Stranglethorn",
+      "alias": "tờ rang gồ thon",
+      "confidence": "check",
+      "note": "Stranglethorn Vale",
+      "disabled": true
+    },
+    {
+      "grapheme": "Tanaris",
+      "alias": "ta na rít",
+      "confidence": "high",
+      "note": "Tanaris",
+      "disabled": true
+    },
+    {
+      "grapheme": "Azshara",
+      "alias": "át sa ra",
+      "confidence": "high",
+      "note": "Azshara"
+    },
+    {
+      "grapheme": "Felwood",
+      "alias": "pheo út",
+      "confidence": "check",
+      "note": "Felwood"
+    },
+    {
+      "grapheme": "Winterspring",
+      "alias": "uyn tơ pờ ring",
+      "confidence": "check",
+      "note": "Winterspring",
+      "disabled": true
+    },
+    {
+      "grapheme": "Moonglade",
+      "alias": "mun gờ lết",
+      "confidence": "high",
+      "note": "Moonglade"
+    },
+    {
+      "grapheme": "Silithus",
+      "alias": "xi li thớt",
+      "confidence": "high",
+      "note": "Silithus"
+    },
+    {
+      "grapheme": "Hyjal",
+      "alias": "hai dan",
+      "confidence": "high",
+      "note": "Mount Hyjal"
+    },
+    {
+      "grapheme": "Un'Goro",
+      "alias": "un gô rô",
+      "confidence": "high",
+      "note": "Un'Goro Crater"
+    },
+    {
+      "grapheme": "Dustwallow",
+      "alias": "đắt goa lâu",
+      "confidence": "check",
+      "note": "Dustwallow Marsh",
+      "disabled": true
+    },
+    {
+      "grapheme": "Zoram",
+      "alias": "dô ram",
+      "confidence": "high",
+      "note": "Zoram Strand"
+    },
+    {
+      "grapheme": "Chasm",
+      "alias": "ca dầm",
+      "confidence": "high",
+      "note": "Ragefire Chasm / Gaping Chasm"
+    },
+    {
+      "grapheme": "Quay",
+      "alias": "ki",
+      "confidence": "high",
+      "note": "Bến cảng (Quay)"
+    },
+    {
+      "grapheme": "Quel'Thalas",
+      "alias": "quen tha lát",
+      "confidence": "high",
+      "note": "Quel'Thalas"
+    },
+    {
+      "grapheme": "Eldre'Thalas",
+      "alias": "eo đờ rê tha lát",
+      "confidence": "high",
+      "note": "Eldre'Thalas"
+    },
+    {
+      "grapheme": "Ahn'Qiraj",
+      "alias": "an ki rát",
+      "confidence": "high",
+      "note": "Ahn'Qiraj"
+    },
+    {
+      "grapheme": "Qiraji",
+      "alias": "ki ra gi",
+      "confidence": "high",
+      "note": "Chủng tộc Qiraji"
+    },
+    {
+      "grapheme": "Zul'Gurub",
+      "alias": "dun gu rúp",
+      "confidence": "high",
+      "note": "Zul'Gurub"
+    },
+    {
+      "grapheme": "Zul'Farrak",
+      "alias": "dun pha rắc",
+      "confidence": "high",
+      "note": "Zul'Farrak"
+    },
+    {
+      "grapheme": "Atal'Hakkar",
+      "alias": "a tan hắc ca",
+      "confidence": "high",
+      "note": "Temple of Atal'Hakkar"
+    },
+    {
+      "grapheme": "Atal'ai",
+      "alias": "a ta lai",
+      "confidence": "high",
+      "note": "Atal'ai"
+    },
+    {
+      "grapheme": "Naxxramas",
+      "alias": "nắc ra mát",
+      "confidence": "high",
+      "note": "Naxxramas"
+    },
+    {
+      "grapheme": "Scholomance",
+      "alias": "cô lô men",
+      "confidence": "high",
+      "note": "Scholomance"
+    },
+    {
+      "grapheme": "Stratholme",
+      "alias": "tờ rát hôm",
+      "confidence": "check",
+      "note": "Stratholme",
+      "disabled": true
+    },
+    {
+      "grapheme": "Uldaman",
+      "alias": "un đa man",
+      "confidence": "high",
+      "note": "Uldaman"
+    },
+    {
+      "grapheme": "Maraudon",
+      "alias": "ma rau đôn",
+      "confidence": "high",
+      "note": "Maraudon"
+    },
+    {
+      "grapheme": "Razorfen",
+      "alias": "rây dơ phen",
+      "confidence": "high",
+      "note": "Razorfen Kraul/Downs"
+    },
+    {
+      "grapheme": "Blackfathom",
+      "alias": "bờ lách pha thầm",
+      "confidence": "high",
+      "note": "Blackfathom Deeps",
+      "disabled": true
+    },
+    {
+      "grapheme": "Blackrock",
+      "alias": "bờ lách róc",
+      "confidence": "high",
+      "note": "Blackrock Spire/Depths",
+      "disabled": true
+    },
+    {
+      "grapheme": "Deadmines",
+      "alias": "đét mai",
+      "confidence": "high",
+      "note": "The Deadmines",
+      "disabled": true
+    },
+    {
+      "grapheme": "Shadowfang",
+      "alias": "sa đâu phăng",
+      "confidence": "high",
+      "note": "Shadowfang Keep",
+      "disabled": true
+    },
+    {
+      "grapheme": "Orc",
+      "alias": "oóc",
+      "confidence": "high",
+      "note": "Chủng tộc Orc",
+      "disabled": true
+    },
+    {
+      "grapheme": "Dwarf",
+      "alias": "đoáp",
+      "confidence": "high",
+      "note": "Chủng tộc Dwarf",
+      "disabled": true
+    },
+    {
+      "grapheme": "Gnome",
+      "alias": "nôm",
+      "confidence": "high",
+      "note": "Chủng tộc Gnome",
+      "disabled": true
+    },
+    {
+      "grapheme": "Elf",
+      "alias": "eo",
+      "confidence": "high",
+      "note": "Chủng tộc Elf",
+      "disabled": true
+    },
+    {
+      "grapheme": "Tauren",
+      "alias": "tau rần",
+      "confidence": "high",
+      "note": "Chủng tộc Tauren",
+      "disabled": true
+    },
+    {
+      "grapheme": "Troll",
+      "alias": "trôn",
+      "confidence": "high",
+      "note": "Chủng tộc Troll",
+      "disabled": true
+    },
+    {
+      "grapheme": "Goblin",
+      "alias": "góp lin",
+      "confidence": "high",
+      "note": "Chủng tộc Goblin",
+      "disabled": true
+    },
+    {
+      "grapheme": "Undead",
+      "alias": "ăn đét",
+      "confidence": "high",
+      "note": "Chủng tộc Undead",
+      "disabled": true
+    },
+    {
+      "grapheme": "Ogre",
+      "alias": "âu gơ",
+      "confidence": "high",
+      "note": "Quái Ogre",
+      "disabled": true
+    },
+    {
+      "grapheme": "Gnoll",
+      "alias": "nôn",
+      "confidence": "high",
+      "note": "Quái Gnoll",
+      "disabled": true
+    },
+    {
+      "grapheme": "Kobold",
+      "alias": "cô bôn",
+      "confidence": "high",
+      "note": "Quái Kobold",
+      "disabled": true
+    },
+    {
+      "grapheme": "Murloc",
+      "alias": "mơ lốc",
+      "confidence": "high",
+      "note": "Quái Murloc"
+    },
+    {
+      "grapheme": "Furbolg",
+      "alias": "phơ bốc",
+      "confidence": "high",
+      "note": "Quái Furbolg",
+      "disabled": true
+    },
+    {
+      "grapheme": "Quilboar",
+      "alias": "quiu bo",
+      "confidence": "high",
+      "note": "Quái Quilboar"
+    },
+    {
+      "grapheme": "Trogg",
+      "alias": "tróc",
+      "confidence": "high",
+      "note": "Quái Trogg"
+    },
+    {
+      "grapheme": "Worgen",
+      "alias": "uoóc gần",
+      "confidence": "high",
+      "note": "Người sói Worgen",
+      "disabled": true
+    },
+    {
+      "grapheme": "Satyr",
+      "alias": "sa tia",
+      "confidence": "high",
+      "note": "Quỷ Satyr"
+    },
+    {
+      "grapheme": "Dryad",
+      "alias": "đờ rai át",
+      "confidence": "high",
+      "note": "Tinh linh Dryad",
+      "disabled": true
+    },
+    {
+      "grapheme": "Centaur",
+      "alias": "sen to",
+      "confidence": "high",
+      "note": "Nhân mã Centaur",
+      "disabled": true
+    },
+    {
+      "grapheme": "Nathrezim",
+      "alias": "na thê dim",
+      "confidence": "high",
+      "note": "Chúa quỷ Nathrezim"
+    },
+    {
+      "grapheme": "Harpy",
+      "alias": "ha pi",
+      "confidence": "high",
+      "note": "Yêu nữ Harpy",
+      "disabled": true
+    },
+    {
+      "grapheme": "Wildkin",
+      "alias": "goai kin",
+      "confidence": "high",
+      "note": "Wildkin",
+      "disabled": true
+    },
+    {
+      "grapheme": "Druid",
+      "alias": "đờ rui",
+      "confidence": "high",
+      "note": "Class Druid",
+      "disabled": true
+    },
+    {
+      "grapheme": "Shaman",
+      "alias": "sa man",
+      "confidence": "high",
+      "note": "Class Shaman",
+      "disabled": true
+    },
+    {
+      "grapheme": "Paladin",
+      "alias": "pa la đin",
+      "confidence": "high",
+      "note": "Class Paladin",
+      "disabled": true
+    },
+    {
+      "grapheme": "Warlock",
+      "alias": "woa lốc",
+      "confidence": "high",
+      "note": "Class Warlock",
+      "disabled": true
+    },
+    {
+      "grapheme": "Rogue",
+      "alias": "rốc",
+      "confidence": "high",
+      "note": "Class Rogue",
+      "disabled": true
+    },
+    {
+      "grapheme": "Mage",
+      "alias": "mếch",
+      "confidence": "high",
+      "note": "Class Mage",
+      "disabled": true
+    },
+    {
+      "grapheme": "Priest",
+      "alias": "pờ rít",
+      "confidence": "high",
+      "note": "Class Priest",
+      "disabled": true
+    },
+    {
+      "grapheme": "Priestess",
+      "alias": "pờ rít tét",
+      "confidence": "high",
+      "note": "Nữ tư tế Priestess",
+      "disabled": true
+    },
+    {
+      "grapheme": "Warrior",
+      "alias": "woa ri ơ",
+      "confidence": "high",
+      "note": "Class Warrior",
+      "disabled": true
+    },
+    {
+      "grapheme": "Warchief",
+      "alias": "woa chíp",
+      "confidence": "high",
+      "note": "Tù trưởng Warchief",
+      "disabled": true
+    },
+    {
+      "grapheme": "Apothecary",
+      "alias": "ơ po thê ca ri",
+      "confidence": "high",
+      "note": "Dược sư Apothecary",
+      "disabled": true
+    },
+    {
+      "grapheme": "Arcane",
+      "alias": "a cên",
+      "confidence": "high",
+      "note": "Phép thuật Arcane",
+      "disabled": true
+    },
+    {
+      "grapheme": "Lich",
+      "alias": "lích",
+      "confidence": "high",
+      "note": "Lich King",
+      "disabled": true
+    },
+    {
+      "grapheme": "Mithril",
+      "alias": "mít thriu",
+      "confidence": "high",
+      "note": "Kim loại Mithril"
+    },
+    {
+      "grapheme": "Thorium",
+      "alias": "tho ri ầm",
+      "confidence": "high",
+      "note": "Kim loại Thorium"
+    },
+    {
+      "grapheme": "E'ko",
+      "alias": "ê cô",
+      "confidence": "high",
+      "note": "Winterfall E'ko"
+    },
+    {
+      "grapheme": "Elune",
+      "alias": "ê lun",
+      "confidence": "high",
+      "note": "Nữ thần Elune"
+    },
+    {
+      "grapheme": "Thrall",
+      "alias": "thờ ron",
+      "confidence": "high",
+      "note": "Warchief Thrall"
+    },
+    {
+      "grapheme": "Sylvanas",
+      "alias": "xiu va nát",
+      "confidence": "high",
+      "note": "Sylvanas Windrunner"
+    },
+    {
+      "grapheme": "Arthas",
+      "alias": "a thát",
+      "confidence": "high",
+      "note": "Arthas"
+    },
+    {
+      "grapheme": "Jaina",
+      "alias": "giây na",
+      "confidence": "high",
+      "note": "Jaina Proudmoore"
+    },
+    {
+      "grapheme": "Tyrande",
+      "alias": "ti ran đơ",
+      "confidence": "high",
+      "note": "Tyrande Whisperwind"
+    },
+    {
+      "grapheme": "Malfurion",
+      "alias": "man phu ri ồn",
+      "confidence": "high",
+      "note": "Malfurion"
+    },
+    {
+      "grapheme": "Cenarius",
+      "alias": "sê na ri ớt",
+      "confidence": "high",
+      "note": "Cenarius"
+    },
+    {
+      "grapheme": "Illidan",
+      "alias": "i li đan",
+      "confidence": "high",
+      "note": "Illidan"
+    },
+    {
+      "grapheme": "Onyxia",
+      "alias": "ô ních xi a",
+      "confidence": "high",
+      "note": "Onyxia"
+    },
+    {
+      "grapheme": "Ragnaros",
+      "alias": "rác na rót",
+      "confidence": "high",
+      "note": "Ragnaros"
+    },
+    {
+      "grapheme": "Nefarian",
+      "alias": "nê pha ri ần",
+      "confidence": "high",
+      "note": "Nefarian"
+    },
+    {
+      "grapheme": "C'Thun",
+      "alias": "cơ thun",
+      "confidence": "high",
+      "note": "Cổ thần C'Thun"
+    },
+    {
+      "grapheme": "Kel'Thuzad",
+      "alias": "keo thu dát",
+      "confidence": "high",
+      "note": "Kel'Thuzad"
+    },
+    {
+      "grapheme": "Hakkar",
+      "alias": "hắc ca",
+      "confidence": "high",
+      "note": "Hakkar"
+    },
+    {
+      "grapheme": "Hakkari",
+      "alias": "hắc ca ri",
+      "confidence": "high",
+      "note": "Hakkari"
+    },
+    {
+      "grapheme": "Arugal",
+      "alias": "a ru gan",
+      "confidence": "high",
+      "note": "Archmage Arugal"
+    },
+    {
+      "grapheme": "Varimathras",
+      "alias": "va ri ma thờ rát",
+      "confidence": "high",
+      "note": "Varimathras"
+    },
+    {
+      "grapheme": "VanCleef",
+      "alias": "van cờ líp",
+      "confidence": "high",
+      "note": "Edwin VanCleef"
+    },
+    {
+      "grapheme": "Al'Akir",
+      "alias": "an a kia",
+      "confidence": "high",
+      "note": "Al'Akir"
+    },
+    {
+      "grapheme": "An'she",
+      "alias": "an sê",
+      "confidence": "high",
+      "note": "Thần Mặt Trời An'she"
+    },
+    {
+      "grapheme": "Aku'mai",
+      "alias": "a cu mai",
+      "confidence": "high",
+      "note": "Aku'mai"
+    },
+    {
+      "grapheme": "Mau'ari",
+      "alias": "mau a ri",
+      "confidence": "high",
+      "note": "Witch Doctor Mau'ari"
+    },
+    {
+      "grapheme": "Lar'korwi",
+      "alias": "la co uy",
+      "confidence": "high",
+      "note": "Lar'korwi"
+    },
+    {
+      "grapheme": "Mok'Morokk",
+      "alias": "mốc mô róc",
+      "confidence": "high",
+      "note": "Mok'Morokk"
+    },
+    {
+      "grapheme": "Throm'ka",
+      "alias": "thờ rôm ca",
+      "confidence": "high",
+      "note": "Lời chào Orc Throm'ka"
+    },
+    {
+      "grapheme": "Lok'tar",
+      "alias": "lốc ta",
+      "confidence": "high",
+      "note": "Lời hô Orc Lok'tar"
+    },
+    {
+      "grapheme": "Stalvan",
+      "alias": "tan van",
+      "confidence": "high",
+      "note": "Stalvan Mistmantle",
+      "disabled": true
+    },
+    {
+      "grapheme": "Anthion",
+      "alias": "an thi ồn",
+      "confidence": "high",
+      "note": "Anthion Harmon"
+    },
+    {
+      "grapheme": "Raene",
+      "alias": "rây nơ",
+      "confidence": "high",
+      "note": "Raene Wolfrunner"
+    },
+    {
+      "grapheme": "Gazlowe",
+      "alias": "gát lâu",
+      "confidence": "high",
+      "note": "Gazlowe"
+    },
+    {
+      "grapheme": "Chromie",
+      "alias": "cờ rô mi",
+      "confidence": "high",
+      "note": "Chromie"
+    }
   ]
 }
