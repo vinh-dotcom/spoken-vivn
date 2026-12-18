@@ -97,6 +97,7 @@ node scripts/sync-addon.mjs rollback <batchId>
 
 Repo đi kèm cầu nối OpenAI-compatible để cắm trực tiếp **CIT Voice Studio** (VieNeu-TTS v3 Turbo, 25 giọng tiếng Việt + nhân bản giọng) vào provider `VoiceStudio` của `spoken.quest`:
 
-- [`scripts/cit-voicestudio-bridge.mjs`](scripts/cit-voicestudio-bridge.mjs): máy chủ cầu nối (hỗ trợ khoá `BRIDGE_API_KEY`, hàng đợi tuần tự, chuẩn hoá thẻ cảm xúc, tự nạp lại `voice-map.json`, tự chuyển WAV → MP3 qua `ffmpeg` nếu cần).
-- [`scripts/voice-map.json`](scripts/voice-map.json): bảng ánh xạ đầy đủ **90 slot nhân vật WoW** của Spoken sang **25 giọng VieNeu-TTS v3 Turbo** (kèm `speed`/`temperature` cho từng chủng tộc).
+- [`scripts/cit-voicestudio-bridge.mjs`](scripts/cit-voicestudio-bridge.mjs): máy chủ cầu nối (hỗ trợ khoá `BRIDGE_API_KEY`, hàng đợi tuần tự, chuẩn hoá thẻ cảm xúc, tự nạp lại `voice-map.json`, khớp tên giọng không phân biệt hoa thường, tự chuyển WAV → MP3 qua `ffmpeg` nếu cần).
+- [`scripts/voice-map.json`](scripts/voice-map.json): bảng ánh xạ đầy đủ **90 slot nhân vật WoW** của Spoken sang các giọng nhân bản trong CIT Voice Studio (kèm `speed`/`temperature` cho từng chủng tộc).
+- [`scripts/regen-by-voice.mjs`](scripts/regen-by-voice.mjs): công cụ tự động tìm và xếp hàng tạo lại (`POST /api/v1/quests/generate`) **đúng các file thoại đã tạo trước đó** khi bạn đổi mẫu giọng trong CIT (hỗ trợ xem trước `dry-run` và lọc theo ngày `--before YYYY-MM-DD`).
 - [`docs/CIT-VOICESTUDIO-SETUP.md`](docs/CIT-VOICESTUDIO-SETUP.md): hướng dẫn chi tiết từng bước cài đặt CIT Voice Studio, bật Cloudflare Tunnel, kết nối vào `https://spoken.quest/profile` và test tạo thử 5–10 câu đầu tiên.
