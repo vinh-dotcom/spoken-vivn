@@ -211,17 +211,37 @@ async function fetchCitVoices() {
   return data;
 }
 
+function buildVoiceLookup(citVoices) {
+  const exact = new Set();
+  const byLower = new Map();
+  for (const v of citVoices) {
+    const id = v.id || v.name;
+    if (!id) continue;
+    exact.add(id);
+    if (!byLower.has(id.toLowerCase())) byLower.set(id.toLowerCase(), id);
+    if (v.name && !byLower.has(v.name.toLowerCase())) byLower.set(v.name.toLowerCase(), id);
+  }
+  return { exact, byLower };
+}
+
+function matchCitVoice(target, lookup) {
+  if (!target || lookup.exact.size === 0) return target;
+  if (lookup.exact.has(target)) return target;
+  const ci = lookup.byLower.get(target.toLowerCase());
+  return ci || null;
+}
+
 function buildVoiceList(voiceMap, citVoices) {
   const locale = voiceMap.locale || "viVN";
   const suffix = locale === "enUS" ? "" : `@${locale}`;
-  const available = new Set(citVoices.map((v) => v.id || v.name).filter(Boolean));
+  const lookup = buildVoiceLookup(citVoices);
   const byName = new Map();
 
   // 1. Add all mapped Spoken slots from voice-map.json
   for (const [slot, cfg] of Object.entries(voiceMap.slots || {})) {
     const profileName = `${slot}${suffix}`;
     const targetVoice = cfg?.voice_id || voiceMap.defaults?.voice_id;
-    if (available.size > 0 && targetVoice && !available.has(targetVoice)) {
+    if (lookup.exact.size > 0 && targetVoice && !matchCitVoice(targetVoice, lookup)) {
       console.warn(
         `[bridge] Warning: slot "${slot}" maps to "${targetVoice}", which is not in CIT /voices (will fall back to "${voiceMap.defaults?.voice_id || "default"}")`,
       );
@@ -245,14 +265,15 @@ function buildVoiceList(voiceMap, citVoices) {
   return [...byName.values()];
 }
 
-function resolveSlotConfig(requestedVoice, voiceMap, citVoiceIds) {
+function resolveSlotConfig(requestedVoice, voiceMap, citLookup) {
   const defaults = voiceMap.defaults || {};
   const raw = String(requestedVoice || "").trim();
 
   // Direct match if the user cloned a voice in CIT literally named e.g. "orc-male-guard@viVN"
-  if (raw && citVoiceIds.has(raw)) {
+  const directMatch = raw ? matchCitVoice(raw, citLookup) : null;
+  if (directMatch && citLookup.exact.size > 0) {
     return {
-      voice_id: raw,
+      voice_id: directMatch,
       speed: defaults.speed ?? 1.0,
       temperature: defaults.temperature ?? 0.8,
       use_pronunciation_dict: defaults.use_pronunciation_dict ?? true,
@@ -264,10 +285,15 @@ function resolveSlotConfig(requestedVoice, voiceMap, citVoiceIds) {
   const slotCfg = (voiceMap.slots && voiceMap.slots[slot]) || {};
   let voiceId = slotCfg.voice_id || defaults.voice_id || "";
 
-  if (citVoiceIds.size > 0 && voiceId && !citVoiceIds.has(voiceId)) {
-    const fallback = defaults.voice_id || [...citVoiceIds][0];
-    console.warn(`[bridge] Voice "${voiceId}" missing for slot "${slot}", falling back to "${fallback}"`);
-    voiceId = fallback;
+  if (citLookup.exact.size > 0 && voiceId) {
+    const matched = matchCitVoice(voiceId, citLookup);
+    if (matched) {
+      voiceId = matched;
+    } else {
+      const fallback = matchCitVoice(defaults.voice_id, citLookup) || defaults.voice_id || [...citLookup.exact][0];
+      console.warn(`[bridge] Voice "${voiceId}" missing for slot "${slot}", falling back to "${fallback}"`);
+      voiceId = fallback;
+    }
   }
 
   return {
@@ -281,15 +307,15 @@ function resolveSlotConfig(requestedVoice, voiceMap, citVoiceIds) {
 
 async function synthesizeWithCit({ voice, input }) {
   const voiceMap = loadVoiceMap();
-  let citVoiceIds = new Set();
+  let citLookup = { exact: new Set(), byLower: new Map() };
   try {
     const list = await fetchCitVoices();
-    citVoiceIds = new Set(list.map((v) => v.id || v.name).filter(Boolean));
+    citLookup = buildVoiceLookup(list);
   } catch {
     // Proceed with configured voice_id if /voices momentarily failed
   }
 
-  const cfg = resolveSlotConfig(voice, voiceMap, citVoiceIds);
+  const cfg = resolveSlotConfig(voice, voiceMap, citLookup);
   const cleanedText = prepareTextForCit(input, {
     stripUnsupportedTags: cfg.strip_unsupported_tags,
   });
