@@ -76,6 +76,23 @@ Script [`scripts/sync-spoken.mjs`](scripts/sync-spoken.mjs) tự động xử l�
 
 ---
 
+## Đồng bộ Địa danh (`places`), Trùm (`bosses`) và Sách/Tài liệu (`readables`)
+
+Dùng [`scripts/sync-addon.mjs`](scripts/sync-addon.mjs) cùng file `viVN-vietcraft/forever-addon-*.csv` để đồng bộ cả 3 phần mở rộng lên lớp `original`:
+
+```bash
+# Lập kế hoạch kiểm tra trước (không ghi lên server)
+node scripts/sync-addon.mjs plan --section all --keyword vi
+
+# Đẩy thử hoặc đẩy toàn bộ (section: all | places | bosses | readables)
+node scripts/sync-addon.mjs push --section all --batch-size 500 --yes
+
+# Hoàn tác một batch nếu cần
+node scripts/sync-addon.mjs rollback <batchId>
+```
+
+---
+
 ## Tạo Voice Pack miễn phí trên máy tính với CIT Voice Studio
 
 Repo đi kèm cầu nối OpenAI-compatible để cắm trực tiếp **CIT Voice Studio** (VieNeu-TTS v3 Turbo, 25 giọng tiếng Việt + nhân bản giọng) vào provider `VoiceStudio` của `spoken.quest`:
