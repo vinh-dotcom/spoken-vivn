@@ -18,6 +18,7 @@
  *   VOICE_MAP_PATH  (default: ./scripts/voice-map.json)
  */
 
+import "./load-env.mjs";
 import { spawn } from "node:child_process";
 import crypto from "node:crypto";
 import fs from "node:fs";

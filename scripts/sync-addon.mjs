@@ -14,6 +14,7 @@
  *   node scripts/sync-addon.mjs rollback <batchId>
  */
 
+import "./load-env.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import process from "node:process";

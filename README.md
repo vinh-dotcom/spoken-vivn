@@ -6,25 +6,20 @@ Công cụ đồng bộ bản dịch tiếng Việt từ **Viet Craft** (`viVN-v
 
 ## Kết nối nhanh CIT Voice Studio ↔ Spoken (hàng ngày)
 
-Mở ứng dụng **CIT Voice Studio** trước, `cd` vào thư mục `spoken-vivn`, sau đó chạy 2 cửa sổ:
+**Thiết lập 1 lần duy nhất:** copy file [`.env.example`](.env.example) thành `.env` rồi điền `BRIDGE_API_KEY` và `SPOKEN_TOKEN` của bạn (`.env` đã nằm trong `.gitignore`, các script trong `scripts/` tự động đọc `.env`).
 
-- **Cửa sổ 1 — Cầu nối (Windows PowerShell):**
-  ```powershell
-  git pull
-  $env:BRIDGE_API_KEY = "DAN_KEY_CUA_BAN_VAO_DAY"
-  node scripts/cit-voicestudio-bridge.mjs
-  ```
-- **Cửa sổ 1 — Cầu nối (macOS / Linux):**
+**Chạy hàng ngày** (mở ứng dụng **CIT Voice Studio** trước, `cd` vào thư mục `spoken-vivn`):
+
+- **Cửa sổ 1 — Cầu nối (cả Windows PowerShell & macOS/Linux):**
   ```bash
   git pull
-  export BRIDGE_API_KEY="DAN_KEY_CUA_BAN_VAO_DAY"
   node scripts/cit-voicestudio-bridge.mjs
   ```
 - **Cửa sổ 2 — Cloudflare Tunnel (cả Windows & macOS/Linux):**
   ```bash
   cloudflared tunnel --url http://127.0.0.1:8010
   ```
-- Copy link `https://....trycloudflare.com` dán vào **`https://spoken.quest/profile`** → mục **VoiceStudio** (**API Key** = `BRIDGE_API_KEY`, **Model** = `vieneu-v3-turbo`, **Concurrency** = `1`) → **Save**.
+- Copy link `https://....trycloudflare.com` dán vào **`https://spoken.quest/profile`** → mục **VoiceStudio** (**API Key** = `BRIDGE_API_KEY` trong `.env`, **Model** = `vieneu-v3-turbo`, **Concurrency** = `1`) → **Save**.
 
 ## Yêu cầu
 

@@ -1,5 +1,6 @@
 .env
 .env.*
+!.env.example
 .spoken-cache/
 sync-output/
 node_modules/

@@ -4,6 +4,31 @@ Tài liệu gom gọn toàn bộ các lệnh dùng thường xuyên (hỗ trợ 
 
 ---
 
+## 0. Tạo file `.env` lưu key (chỉ cần làm 1 lần trên mỗi máy)
+
+Toàn bộ các script (`cit-voicestudio-bridge.mjs`, `regen-by-voice.mjs`, `sync-spoken.mjs`, `sync-addon.mjs`) đều **tự động đọc file `.env`** ở thư mục gốc `spoken-vivn`, nên bạn không cần gõ `export` hay `$env:...` mỗi lần mở máy nữa. File `.env` đã nằm trong `.gitignore` nên không bị đẩy lên GitHub.
+
+**Windows (PowerShell):**
+```powershell
+Copy-Item .env.example .env
+notepad .env
+```
+
+**macOS / Linux:**
+```bash
+cp .env.example .env
+open -e .env   # hoặc: nano .env
+```
+
+Điền 2 dòng trong `.env` rồi lưu lại:
+```env
+BRIDGE_API_KEY=chuoi-bi-mat-tu-dat-cua-ban
+SPOKEN_TOKEN=spk_token_spoken_cua_ban
+```
+*(Muốn sinh chuỗi `BRIDGE_API_KEY` ngẫu nhiên 1 lần: chạy `node -e "console.log(require('crypto').randomBytes(24).toString('hex'))"`.)*
+
+---
+
 ## 1. Quy trình 4 bước kết nối CIT ↔ Spoken (dùng hàng ngày)
 
 > **Lưu ý quan trọng:** Luôn `cd` vào đúng thư mục repo `spoken-vivn` trước khi chạy lệnh (ví dụ Windows: `cd "C:\Users\ADMIN\Documents\spoken viVN\spoken-vivn"`, macOS: `cd ~/spoken-vivn`).
@@ -16,26 +41,11 @@ git pull
 ```
 
 ### Bước 2 — Chạy cầu nối (`cit-voicestudio-bridge.mjs`) ở Cửa sổ 1
-> **Mẹo:** Nên đặt cố định một chuỗi `BRIDGE_API_KEY` riêng của bạn (ví dụ một chuỗi ngẫu nhiên 32–48 ký tự) để lần sau bật lại không cần đổi API Key trên `spoken.quest/profile`.
-
-**Windows (PowerShell):**
-```powershell
-# (Chỉ cần chạy 1 lần nếu muốn tạo key ngẫu nhiên mới)
-# node -e "console.log(require('crypto').randomBytes(24).toString('hex'))"
-
-$env:BRIDGE_API_KEY = "DAN_KEY_CUA_BAN_VAO_DAY"
-node scripts/cit-voicestudio-bridge.mjs
-```
-
-**macOS / Linux (Terminal):**
+Chạy cùng 1 lệnh trên cả **Windows PowerShell** và **macOS / Linux** *(tự đọc `BRIDGE_API_KEY` từ `.env`)*:
 ```bash
-# (Chỉ cần chạy 1 lần nếu muốn tạo key ngẫu nhiên mới)
-# openssl rand -hex 24
-
-export BRIDGE_API_KEY="DAN_KEY_CUA_BAN_VAO_DAY"
 node scripts/cit-voicestudio-bridge.mjs
 ```
-Giữ nguyên Cửa sổ 1 đang chạy (sẽ hiện `listening on http://127.0.0.1:8010`).
+Giữ nguyên Cửa sổ 1 đang chạy (sẽ hiện `listening on http://127.0.0.1:8010` và `Bridge API key protection : ENABLED`).
 
 ### Bước 3 — Bật Cloudflare Tunnel ở Cửa sổ 2
 Chạy lệnh giống nhau trên cả **Windows PowerShell** và **macOS / Linux**:
