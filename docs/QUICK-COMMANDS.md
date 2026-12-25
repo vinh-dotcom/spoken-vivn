@@ -146,11 +146,19 @@ node scripts/sync-spoken.mjs push --yes
 
 ### Địa danh / Trùm / Sách (`scripts/sync-addon.mjs`)
 ```bash
-export SPOKEN_TOKEN="spk_..."
-
 node scripts/sync-addon.mjs plan --section all --keyword vi
 node scripts/sync-addon.mjs push --section all --batch-size 500 --yes
 ```
+
+### Đẩy chỉ đạo diễn xuất (`Direction`) & Từ điển phát âm (`Lexicon`)
+```bash
+# Đẩy 43 Direction chuẩn WoW cho Fish Audio S3 / ElevenLabs (tự đọc SPOKEN_TOKEN từ .env)
+node scripts/sync-race-tags.mjs push --yes
+
+# Cập nhật từ điển phát âm lên Spoken
+node scripts/sync-lexicon.mjs push --yes
+```
+*(Xem trọn bộ 17 Prompt + Preview text tiếng Việt cho mục **Design new voice** tại [`docs/VOICE-DESIGN-PROMPTS-FISH.md`](VOICE-DESIGN-PROMPTS-FISH.md).)*
 
 ---
 
