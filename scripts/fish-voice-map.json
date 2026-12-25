@@ -1,0 +1,203 @@
+{
+  "locale": "viVN",
+  "defaults": {
+    "model": "s3-pro-free",
+    "language": "vi",
+    "profile": "human-nam",
+    "fallback_to_default": false,
+    "speed": 1.0,
+    "temperature": 0.72,
+    "top_p": 0.72
+  },
+  "profiles": {
+    "narrator": {
+      "audio": "fish-refs/narrator.mp3",
+      "transcript": "Đã bao thế kỷ trôi qua kể từ ngày ngọn lửa chiến tranh thiêu rụi vùng đất này... Ngươi có nghe thấy tiếng gió rít qua những bức tường đổ nát kia không? Cẩn thận đấy! Bí mật ngủ yên dưới lòng đất sắp thức tỉnh rồi.",
+      "reference_id": ""
+    },
+    "human-nam": {
+      "audio": "fish-refs/human-nam.mp3",
+      "transcript": "Ngươi tới đúng lúc lắm, nhà thám hiểm! Trinh sát vừa báo tin bọn cướp đã tụ tập ngay bên kia cánh rừng... Ta không thể bỏ mặc dân làng được. Ngươi có đủ can đảm cùng ta giữ vững tiền đồn này qua đêm nay không?",
+      "reference_id": ""
+    },
+    "human-nu": {
+      "audio": "fish-refs/human-nu.mp3",
+      "transcript": "Khoan đã, đừng vội rời đi! Bức thư này vừa được gửi khẩn từ Stormwind... Nếu những gì ghi trong này là sự thật, cả vùng đất sẽ lâm nguy mất! Ngươi có chắc mình đã chuẩn bị đủ hành trang cho chuyến đi chưa?",
+      "reference_id": ""
+    },
+    "dwarf-nam": {
+      "audio": "fish-refs/dwarf-nam.mp3",
+      "transcript": "Ha ha! Nhìn xem ai vừa bước vào lò rèn của ta này! Ngươi gọi thanh kiếm cùn kia là vũ khí sao? Đưa ngay đây cho ta! Chỉ cần thêm một ít quặng sắt tốt, ta thề sẽ rèn cho ngươi thứ chém đứt cả giáp rồng luôn đấy!",
+      "reference_id": ""
+    },
+    "dwarf-nu": {
+      "audio": "fish-refs/dwarf-nu.mp3",
+      "transcript": "Đứng thẳng lưng lên nào, người bạn trẻ! Gió tuyết trên đỉnh núi này mà đã làm ngươi run rẩy rồi sao? Uống cạn cốc rượu ấm này đi! Ăn no xong rồi hãy theo ta xuống hầm mỏ — lũ quái vật kia sẽ không tự bỏ chạy đâu!",
+      "reference_id": ""
+    },
+    "elf-nam": {
+      "audio": "fish-refs/elf-nam.mp3",
+      "transcript": "Khu rừng cổ đại này đang rên xiết... Ngươi có cảm nhận được luồng tà khí đang lan rộng dưới tán cây kia không? Đừng coi thường chúng! Nếu chúng ta không hành động trước khi trăng lên, sự cân bằng sẽ mãi mãi tan vỡ.",
+      "reference_id": ""
+    },
+    "elf-nu": {
+      "audio": "fish-refs/elf-nu.mp3",
+      "transcript": "Ánh trăng Elune đã dẫn lối ngươi đến tận nơi này ư? Hãy lắng nghe thật kỹ... Bóng tối đang len lỏi vào tận thánh địa thiêng liêng của chúng ta. Hãy cầm lấy ngọn đuốc này và thanh tẩy nơi đây trước khi quá muộn!",
+      "reference_id": ""
+    },
+    "bloodelf-nam": {
+      "audio": "fish-refs/bloodelf-nam.mp3",
+      "transcript": "Không... ta thực sự không ngờ ngươi lại tìm ra mảnh vải này đấy. Thú vị thật! Ngươi có biết dòng năng lượng bí thuật bên trong nó mong manh đến nhường nào không? Cẩn thận một chút — làm hỏng nó là ta không tha thứ đâu!",
+      "reference_id": ""
+    },
+    "orc-nam": {
+      "audio": "fish-refs/orc-nam.mp3",
+      "transcript": "Ngươi dám đứng trước mặt ta mà nói chuyện rút lui sao?! Chiến binh chân chính không bao giờ quay lưng trước kẻ thù! Cầm rìu lên và xông thẳng vào trại địch — hôm nay, hoặc là vinh quang, hoặc là cái chết!",
+      "reference_id": ""
+    },
+    "orc-nu": {
+      "audio": "fish-refs/orc-nu.mp3",
+      "transcript": "Đủ lời giải thích rồi! Ta không cần nghe thêm lý do nào nữa đâu... Lũ xâm lược đã vượt qua hẻm núi từ sáng sớm rồi! Nếu ngươi còn muốn chứng minh lòng trung thành với bộ tộc, hãy mang đầu tên chỉ huy về đây!",
+      "reference_id": ""
+    },
+    "tauren-nam": {
+      "audio": "fish-refs/tauren-nam.mp3",
+      "transcript": "Chào mừng ngươi đến với thảo nguyên rộng lớn, người bạn đường xa... Đất Mẹ đang thì thầm về một cơn bão lớn sắp kéo tới. Ngươi hãy nghỉ chân một lát đi, rồi lắng nghe lời dặn dò của tổ tiên trước khi tiếp tục hành trình!",
+      "reference_id": ""
+    },
+    "troll-nam": {
+      "audio": "fish-refs/troll-nam.mp3",
+      "transcript": "Hê hê... đừng có bước vội vào sương mù kia chứ, bạn hiền! Ngươi tưởng linh hồn trong rừng rậm này dễ tính lắm sao? Đưa ta mấy chiếc răng nanh kia xem nào... Ồ, vận mệnh của ngươi sắp rẽ sang hướng thú vị rồi đấy!",
+      "reference_id": ""
+    },
+    "undead-nam": {
+      "audio": "fish-refs/undead-nam.mp3",
+      "transcript": "Lại thêm một kẻ sống sót liều mạng mò xuống hầm mộ này ư... Thật đáng thương! Ngươi nghĩ thứ độc dược mới của ta chỉ dùng để dọa nạt thôi sao? Mang mẫu vật này về phòng thí nghiệm ngay — ta không có kiên nhẫn chờ đâu!",
+      "reference_id": ""
+    },
+    "undead-nu": {
+      "audio": "fish-refs/undead-nu.mp3",
+      "transcript": "Suỵt... nói nhỏ thôi, kẻo đánh thức những thứ đang ngủ yên trong bóng tối kia. Ngươi thực sự muốn giúp ta sao? Tốt lắm! Hãy lấy lọ tinh chất này và hoàn thành nghi lễ trước nửa đêm — đừng để ta phải thất vọng đấy!",
+      "reference_id": ""
+    },
+    "goblin-nam": {
+      "audio": "fish-refs/goblin-nam.mp3",
+      "transcript": "Khoan khoan, đừng chạm vào cái cần gạt màu đỏ đó! Trời đất ơi, suýt chút nữa là nổ tung cả xưởng chế tạo của ta rồi! Ngươi có mang đủ bánh răng và thuốc nổ về chưa? Nhanh lên nào — thời gian là vàng bạc đấy bạn ơi!",
+      "reference_id": ""
+    },
+    "goblin-nu": {
+      "audio": "fish-refs/goblin-nu.mp3",
+      "transcript": "Ồ! Cuối cùng cũng có người chịu nhận đơn hàng này rồi sao? Tuyệt vời quá đi mất! Cỗ máy vừa mới hoàn thiện sáng nay thôi, chỉ thiếu đúng một viên lõi năng lượng nữa là chạy vèo vèo ngay — ngươi giúp ta nhé?",
+      "reference_id": ""
+    },
+    "monster": {
+      "audio": "fish-refs/monster.mp3",
+      "transcript": "Grrr... Kẻ nhỏ bé nào dám bén mảng vào hang ổ của ta vậy?! Ngươi mang đồ ăn tới dâng nộp, hay muốn bị nghiền nát dưới nắm đấm này đây?! Nói mau đi — trước khi ta mất hết kiên nhẫn và xé xác ngươi ra!",
+      "reference_id": ""
+    }
+  },
+  "slots": {
+    "narrator-male": { "profile": "narrator", "speed": 0.96, "temperature": 0.68 },
+
+    "human-male-official": { "profile": "human-nam", "speed": 0.98 },
+    "human-male-standard": { "profile": "human-nam", "speed": 1.0 },
+    "human-male-warrior": { "profile": "human-nam", "speed": 1.0, "temperature": 0.78 },
+    "human-male-kid": { "profile": "goblin-nu", "speed": 1.04 },
+    "human-female-official": { "profile": "human-nu", "speed": 0.98 },
+    "human-female-standard": { "profile": "human-nu", "speed": 1.0 },
+    "human-female-warrior": { "profile": "human-nu", "speed": 1.0, "temperature": 0.78 },
+    "human-female-kid": { "profile": "goblin-nu", "speed": 1.06 },
+
+    "dwarf-male-grim": { "profile": "dwarf-nam", "speed": 0.94 },
+    "dwarf-male-guard": { "profile": "dwarf-nam", "speed": 1.0, "temperature": 0.78 },
+    "dwarf-male-standard": { "profile": "dwarf-nam", "speed": 1.0, "temperature": 0.78 },
+    "dwarf-female-guard": { "profile": "dwarf-nu", "speed": 1.0 },
+    "dwarf-female-maternal": { "profile": "dwarf-nu", "speed": 0.96 },
+    "dwarf-female-young": { "profile": "dwarf-nu", "speed": 1.03 },
+
+    "gnome-male-standard": { "profile": "goblin-nam", "speed": 1.02 },
+    "gnome-male-young": { "profile": "goblin-nam", "speed": 1.05 },
+    "gnome-male-zany": { "profile": "goblin-nam", "speed": 1.08, "temperature": 0.85 },
+    "gnome-female-happy": { "profile": "goblin-nu", "speed": 1.04, "temperature": 0.82 },
+    "gnome-female-nerdy": { "profile": "goblin-nu", "speed": 1.02 },
+    "gnome-female-standard": { "profile": "goblin-nu", "speed": 1.02 },
+
+    "nightelf-male-official": { "profile": "elf-nam", "speed": 0.96 },
+    "nightelf-male-standard": { "profile": "elf-nam", "speed": 0.98 },
+    "nightelf-male-warrior": { "profile": "elf-nam", "speed": 1.0 },
+    "nightelf-female-priestess": { "profile": "elf-nu", "speed": 0.95 },
+    "nightelf-female-sentinel": { "profile": "elf-nu", "speed": 1.0 },
+    "nightelf-female-standard": { "profile": "elf-nu", "speed": 0.98 },
+
+    "bloodelf-male": { "profile": "bloodelf-nam", "speed": 1.0 },
+    "bloodelf-female": { "profile": "elf-nu", "speed": 1.0 },
+
+    "skybourneelf-male-3775": { "profile": "elf-nam", "speed": 0.98 },
+    "skybourneelf-male-3776": { "profile": "elf-nam", "speed": 1.0 },
+    "skybourneelf-female-3773": { "profile": "elf-nu", "speed": 0.98 },
+    "skybourneelf-female-3774": { "profile": "elf-nu", "speed": 1.0 },
+
+    "orc-male-guard": { "profile": "orc-nam", "speed": 0.98, "temperature": 0.78 },
+    "orc-male-shady": { "profile": "orc-nam", "speed": 0.95 },
+    "orc-male-standard": { "profile": "orc-nam", "speed": 1.0, "temperature": 0.78 },
+    "orc-male-peon": { "profile": "goblin-nam", "speed": 1.0 },
+    "orc-male-kid": { "profile": "goblin-nu", "speed": 1.03 },
+    "orc-male-boy": { "profile": "goblin-nu", "speed": 1.02 },
+    "orc-female-shaman": { "profile": "orc-nu", "speed": 0.96 },
+    "orc-female-standard": { "profile": "orc-nu", "speed": 1.0 },
+    "orc-female-warrior": { "profile": "orc-nu", "speed": 1.0, "temperature": 0.78 },
+    "orc-female-kid": { "profile": "goblin-nu", "speed": 1.03 },
+
+    "tauren-male-elder": { "profile": "tauren-nam", "speed": 0.94 },
+    "tauren-male-shaman": { "profile": "tauren-nam", "speed": 0.96 },
+    "tauren-male-warrior": { "profile": "tauren-nam", "speed": 0.98 },
+    "tauren-female-official": { "profile": "orc-nu", "speed": 0.96 },
+    "tauren-female-shaman": { "profile": "elf-nu", "speed": 0.95 },
+    "tauren-female-standard": { "profile": "dwarf-nu", "speed": 0.96 },
+
+    "troll-male-dark": { "profile": "troll-nam", "speed": 0.95 },
+    "troll-male-shaman": { "profile": "troll-nam", "speed": 0.98 },
+    "troll-male-standard": { "profile": "troll-nam", "speed": 1.0 },
+    "troll-female-laidback": { "profile": "goblin-nu", "speed": 0.96 },
+    "troll-female-old": { "profile": "undead-nu", "speed": 0.94 },
+    "troll-female-standard": { "profile": "dwarf-nu", "speed": 1.0 },
+
+    "scourge-male-dark": { "profile": "undead-nam", "speed": 0.95 },
+    "scourge-male-standard": { "profile": "undead-nam", "speed": 0.98 },
+    "scourge-male-warrior": { "profile": "undead-nam", "speed": 1.0 },
+    "scourge-female-magic": { "profile": "undead-nu", "speed": 0.96 },
+    "scourge-female-standard": { "profile": "undead-nu", "speed": 0.98 },
+    "scourge-female-warrior": { "profile": "undead-nu", "speed": 1.0 },
+
+    "goblin-male-gruff": { "profile": "goblin-nam", "speed": 1.02 },
+    "goblin-male-guard": { "profile": "goblin-nam", "speed": 1.03 },
+    "goblin-male-zany": { "profile": "goblin-nam", "speed": 1.08, "temperature": 0.85 },
+    "goblin-female-zany": { "profile": "goblin-nu", "speed": 1.06, "temperature": 0.85 },
+
+    "abomination": { "profile": "monster", "speed": 0.9 },
+    "ancient": { "profile": "tauren-nam", "speed": 0.9 },
+    "centaur-male": { "profile": "monster", "speed": 0.98 },
+    "centaur-female": { "profile": "orc-nu", "speed": 0.98 },
+    "dryad": { "profile": "elf-nu", "speed": 1.03 },
+    "elemental": { "profile": "monster", "speed": 0.94 },
+    "elemental-earth": { "profile": "monster", "speed": 0.9 },
+    "elemental-fire": { "profile": "orc-nam", "speed": 1.02 },
+    "elemental-nature": { "profile": "elf-nu", "speed": 0.96 },
+    "elemental-water": { "profile": "elf-nam", "speed": 0.96 },
+    "elemental-wind": { "profile": "undead-nam", "speed": 1.02 },
+    "furbolg-male": { "profile": "monster", "speed": 0.94 },
+    "furbolg-female": { "profile": "orc-nu", "speed": 0.96 },
+    "gnoll": { "profile": "monster", "speed": 1.04 },
+    "harpy": { "profile": "undead-nu", "speed": 1.05 },
+    "imp": { "profile": "goblin-nam", "speed": 1.1 },
+    "nathrezim": { "profile": "undead-nam", "speed": 0.94 },
+    "ogre-male": { "profile": "monster", "speed": 0.92 },
+    "ogre-male-standard": { "profile": "monster", "speed": 0.94 },
+    "quillboar": { "profile": "monster", "speed": 0.98 },
+    "quillboar-male": { "profile": "monster", "speed": 0.98 },
+    "quillboar-female": { "profile": "orc-nu", "speed": 0.98 },
+    "satyr-male": { "profile": "undead-nam", "speed": 1.02 },
+    "spirithealer": { "profile": "elf-nu", "speed": 0.92 },
+    "zombie": { "profile": "monster", "speed": 0.88 }
+  }
+}

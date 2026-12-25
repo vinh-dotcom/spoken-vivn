@@ -160,6 +160,18 @@ node scripts/sync-lexicon.mjs push --yes
 ```
 *(Xem trọn bộ 17 Prompt + Preview text tiếng Việt cho mục **Design new voice** tại [`docs/VOICE-DESIGN-PROMPTS-FISH.md`](VOICE-DESIGN-PROMPTS-FISH.md).)*
 
+### Cầu nối Fish Audio miễn phí (`s3-pro-free` / `s2.1-pro-free`, không cần nạp credit ASR)
+1. Thêm `FISH_API_KEY=...` và `FISH_MODEL=s3-pro-free` vào file `.env`.
+2. Bỏ file clip mẫu 10–30 giây vào thư mục `fish-refs/` (vd. `fish-refs/bloodelf-nam.mp3`, `fish-refs/orc-nam.mp3`… — tên file và transcript khớp sẵn trong [`scripts/fish-voice-map.json`](../scripts/fish-voice-map.json)).
+3. Test tạo thử 1 file MP3 ngay trên máy (chưa cần Tunnel):
+```bash
+node scripts/fish-free-bridge.mjs --test bloodelf-male "Xin chào nhà thám hiểm! Hôm nay ngươi mang tin gì tới đây?"
+```
+4. Chạy cầu nối (tắt `cit-voicestudio-bridge.mjs` trước vì dùng chung cổng `8010`) rồi bật `cloudflared tunnel --url http://127.0.0.1:8010` và dán vào `https://spoken.quest/profile` (mục **VoiceStudio**, **Model** = `s3-pro-free` hoặc `s2.1-pro-free`):
+```bash
+node scripts/fish-free-bridge.mjs
+```
+
 ---
 
 ## 5. Lỗi hay gặp & cách xử lý nhanh
