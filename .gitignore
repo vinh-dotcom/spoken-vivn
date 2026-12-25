@@ -3,5 +3,7 @@
 !.env.example
 .spoken-cache/
 sync-output/
+fish-refs/
+test-*.mp3
 node_modules/
 .DS_Store
