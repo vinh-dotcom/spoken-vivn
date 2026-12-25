@@ -198,6 +198,22 @@
     "quillboar-female": { "profile": "orc-nu", "speed": 0.98 },
     "satyr-male": { "profile": "undead-nam", "speed": 1.02 },
     "spirithealer": { "profile": "elf-nu", "speed": 0.92 },
-    "zombie": { "profile": "monster", "speed": 0.88 }
+    "keeperofthegrove": { "profile": "elf-nam", "speed": 0.94 },
+    "titan-female": { "profile": "elf-nu", "speed": 0.92 },
+    "zombie": { "profile": "monster", "speed": 0.88 },
+
+    "hero-cairne": { "profile": "tauren-nam", "speed": 0.93 },
+    "hero-gazlowe": { "profile": "goblin-nam", "speed": 1.04 },
+    "hero-jaina": { "profile": "human-nu", "speed": 0.98 },
+    "hero-magatha": { "profile": "undead-nu", "speed": 0.94 },
+    "hero-magni": { "profile": "dwarf-nam", "speed": 0.96 },
+    "hero-mekkatorque": { "profile": "goblin-nam", "speed": 1.05 },
+    "hero-revilgaz": { "profile": "goblin-nam", "speed": 1.0 },
+    "hero-rexxar": { "profile": "orc-nam", "speed": 0.95 },
+    "hero-staghelm": { "profile": "elf-nam", "speed": 0.96 },
+    "hero-sylvanas": { "profile": "undead-nu", "speed": 0.95 },
+    "hero-thrall": { "profile": "orc-nam", "speed": 0.96 },
+    "hero-tyrande": { "profile": "elf-nu", "speed": 0.96 },
+    "hero-voljin": { "profile": "troll-nam", "speed": 0.96 }
   }
 }

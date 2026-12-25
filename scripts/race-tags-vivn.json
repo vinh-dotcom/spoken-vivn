@@ -1,59 +1,135 @@
 {
   "locale": "viVN",
-  "note": "Slot-level Direction tags for spoken.quest (PATCH /api/v1/race-tags). Race-level accent keys are intentionally omitted so Vietnamese speech stays natural without foreign accents. Covers the 43 highest-volume WoW Classic/Forever voice slots (>92% of lines).",
+  "note": "Complete WoW-authentic slot-level Direction tags for all 101 live spoken.quest voice slots (PATCH /api/v1/race-tags). Race-level accent keys are intentionally omitted so Vietnamese speech never picks up foreign accents. Audited against Spoken's suggested-directions.ts and Warcraft Classic/Forever lore.",
   "raceTags": {
-    "narrator-male": "calm, warm storyteller, measured dramatic pace, expressive narration",
+    "abomination": "slow, dim-witted, deep guttural voice, lumbering cadence",
+    "ancient": "ancient, slow, deep, resonant, timeless wooden calm",
 
-    "human-male-official": "commanding, dignified, stern authority, measured delivery",
-    "human-male-standard": "natural, grounded, warm conversational tone, expressive",
-    "human-male-warrior": "bold, battle-hardened, resolute, assertive grit",
-    "human-female-official": "poised, authoritative, composed, firm clarity",
-    "human-female-standard": "warm, expressive, natural conversational cadence",
-    "human-female-warrior": "fierce, confident, determined, strong energy",
+    "bloodelf-female": "elegant, cool, poised, subtle aristocratic confidence",
+    "bloodelf-male": "smooth, haughty, charismatic, refined aristocratic wit",
 
-    "dwarf-male-standard": "hearty, boisterous, jovial warmth, sturdy voice",
-    "dwarf-male-guard": "loud, gruff, vigilant soldier, forceful cadence",
-    "dwarf-male-grim": "low, gruff, weathered, grim brooding weight",
+    "centaur-female": "fierce, wild, harsh tribal pride, commanding bark",
+    "centaur-male": "brutal, gravelly, aggressive nomad warlord, harsh cadence",
+
+    "dryad": "light, playful, cheerful woodland spirit, melodic energy",
+
     "dwarf-female-guard": "sturdy, tough, assertive, brisk commanding tone",
     "dwarf-female-maternal": "warm, hearty, caring, steady reassuring tone",
+    "dwarf-female-young": "spirited, cheerful, plucky mountain grit, lively warmth",
+    "dwarf-male-grim": "low, gruff, weathered, grim brooding weight",
+    "dwarf-male-guard": "loud, gruff, vigilant soldier, forceful cadence",
+    "dwarf-male-standard": "hearty, boisterous, jovial warmth, sturdy booming voice",
 
-    "nightelf-female-standard": "serene, graceful, melodic, gentle ancient poise",
-    "nightelf-female-sentinel": "vigilant, proud, focused warrior resolve",
-    "nightelf-female-priestess": "reverent, ethereal, soothing, sacred calm",
-    "nightelf-male-standard": "calm, wise, solemn, unhurried ancient weight",
-    "nightelf-male-official": "noble, formal, measured, dignified authority",
-    "nightelf-male-warrior": "intense, disciplined, stern, proud warrior",
+    "elemental-earth": "deep, rumbling, slow, heavy stone gravitas",
+    "elemental-fire": "crackling intensity, fierce booming wrath, fiery energy",
+    "elemental-nature": "drawling, dragging out every syllable, primal forest hush",
+    "elemental-water": "fluid, calm, deep echoing serenity, flowing rhythm",
+    "elemental-wind": "airy, swift, breathless urgency, whistling restlessness",
 
-    "bloodelf-male": "smooth, haughty, charismatic, aristocratic wit",
-    "bloodelf-female": "elegant, cool, poised, aloof confidence",
-    "skybourneelf-female-3773": "refined, bright, confident, aristocratic poise",
-    "skybourneelf-male-3776": "composed, noble, clear, measured eloquence",
+    "furbolg-female": "raspy, growly, prickly, protective tribal edge",
+    "furbolg-male": "deep, gruff, rumbling bear-like warmth, heavy cadence",
 
-    "orc-male-standard": "deep, gruff, proud warrior, forceful conviction",
-    "orc-male-guard": "harsh, guttural growl, barked commands, intimidating",
-    "orc-male-shady": "low, raspy, calculating, ominous undertone",
-    "orc-female-warrior": "fierce, powerful, bold, battle intensity",
-    "orc-female-standard": "strong, direct, confident, sturdy cadence",
+    "gnoll": "raspy, manic cackle, jittery snarling, wild hyena energy",
 
-    "tauren-male-warrior": "deep, booming, noble strength, steady resonant pace",
-    "tauren-male-elder": "slow, deeply resonant, wise, gentle earthbound warmth",
-    "tauren-male-shaman": "deep, spiritual, reverent, calm rhythmic cadence",
-    "tauren-female-official": "warm, dignified, strong, calm steady presence",
-
-    "troll-male-shaman": "mystical, rhythmic, laid-back, eerie knowing tone",
-    "troll-male-dark": "low, sly, ominous, slow rhythmic menace",
-
-    "scourge-male-warrior": "cold, hollow, raspy menace, grim clipped delivery",
-    "scourge-male-dark": "sinister, dry, eerie whisper-edge, sardonic calm",
-    "scourge-male-standard": "weary, hollow, dry cynical tone, somber",
-    "scourge-female-standard": "cool, eerie, haunting calm, subtle bitterness",
-    "scourge-female-magic": "chilling, arcane, sinister poise, deliberate cadence",
-
-    "goblin-male-zany": "fast-paced, scheming, excitable, mischievous energy",
-    "goblin-male-gruff": "raspy, impatient, streetwise, sarcastic edge",
-    "goblin-female-zany": "snappy, witty, fast-talking, cheeky energy",
-
+    "gnome-female-happy": "bright, bubbly, cheerful sparkle, animated lively pace",
+    "gnome-female-nerdy": "fast, curious, scholarly enthusiasm, eager brisk delivery",
+    "gnome-female-standard": "warm, upbeat, clever, brisk conversational energy",
     "gnome-male-standard": "bright, cheerful, curious, brisk animated pace",
-    "gnome-male-zany": "eccentric, rapid, enthusiastic, quirky delight"
+    "gnome-male-young": "eager, youthful, enthusiastic, quick earnest energy",
+    "gnome-male-zany": "eccentric, rapid, manic delight, quirky inventor energy",
+
+    "goblin-female-zany": "snappy, witty, fast-talking, cheeky streetwise energy",
+    "goblin-male-gruff": "raspy, impatient, cynical, streetwise sarcastic edge",
+    "goblin-male-guard": "blunt, mercenary, gruff impatience, snappy tough tone",
+    "goblin-male-zany": "fast-paced, scheming, excitable, greedy mischievous energy",
+
+    "harpy": "shrill, fierce, mocking venom, wild predatory edge",
+
+    "hero-cairne": "very deep, slow, noble wisdom, warm booming ancestral strength",
+    "hero-gazlowe": "fast, shrewd, upbeat goblin boss, confident streetwise charm",
+    "hero-jaina": "clear, compassionate, dignified archmage, poised earnest strength",
+    "hero-magatha": "aged, raspy, calculating, sinister poise under elder calm",
+    "hero-magni": "deep, booming, regal warmth, fierce dwarven king pride",
+    "hero-mekkatorque": "bright, heroic, rapid enthusiastic genius, commanding cheer",
+    "hero-revilgaz": "gruff, sly, swaggering pirate baron, amused greedy authority",
+    "hero-rexxar": "deep, stoic, weathered lone hunter, quiet brooding intensity",
+    "hero-staghelm": "stern, proud, imperious elder, austere commanding rigidity",
+    "hero-sylvanas": "icy, haunted, bitter regal calm, lethal whispered menace",
+    "hero-thrall": "deep, resolute, noble warchief, warm honorable gravitas",
+    "hero-tyrande": "serene, radiant, fierce high priestess, sacred commanding poise",
+    "hero-voljin": "low, rhythmic, wise shadow hunter, calm ominous resolve",
+
+    "human-female-kid": "bright, innocent, curious childlike wonder, light playful pace",
+    "human-female-official": "poised, authoritative, composed, firm noble clarity",
+    "human-female-standard": "warm, expressive, natural conversational cadence",
+    "human-female-warrior": "fierce, confident, determined, strong heroic energy",
+    "human-male-kid": "eager, lively, innocent youthful excitement, bright pace",
+    "human-male-official": "commanding, dignified, stern authority, measured delivery",
+    "human-male-standard": "natural, grounded, warm conversational tone, expressive",
+    "human-male-warrior": "bold, battle-hardened, resolute, assertive heroic grit",
+
+    "imp": "high, squeaky, cheeky, sarcastic frantic little demon",
+
+    "keeperofthegrove": "noble, deep, ancient forest guardian, solemn melodic wisdom",
+
+    "narrator-male": "calm, warm storyteller, measured dramatic pace, evocative narration",
+
+    "nathrezim": "velvet, sinister, aristocratic dreadlord, cold mocking menace",
+
+    "nightelf-female-priestess": "reverent, ethereal, soothing, sacred moonlit calm",
+    "nightelf-female-sentinel": "vigilant, proud, disciplined, focused warrior resolve",
+    "nightelf-female-standard": "serene, graceful, melodic, gentle ancient poise",
+    "nightelf-male-official": "noble, formal, measured, dignified ancient authority",
+    "nightelf-male-standard": "calm, wise, solemn, unhurried ancient weight",
+    "nightelf-male-warrior": "intense, disciplined, stern, proud timeless warrior",
+
+    "ogre-male-standard": "deep, booming, dim-witted, blunt clumsy giant",
+
+    "orc-female-kid": "spunky, loud, fearless youthful grit, playful boldness",
+    "orc-female-shaman": "deep, soulful, reverent earth-mother strength, steady cadence",
+    "orc-female-standard": "strong, direct, confident, sturdy proud cadence",
+    "orc-female-warrior": "fierce, powerful, bold, fiery battle intensity",
+    "orc-male-guard": "harsh, guttural growl, short barked commands, intimidating",
+    "orc-male-kid": "rough, eager, boisterous boyish pride, bold energy",
+    "orc-male-peon": "meek, grumbling, slow simple-minded worker, weary sigh",
+    "orc-male-shady": "low, raspy, calculating, ominous dark warlock undertone",
+    "orc-male-standard": "deep, gruff, proud warrior, forceful honorable conviction",
+
+    "quillboar-female": "harsh, snorting rasp, territorial fierce aggression",
+    "quillboar-male": "guttural, grunting snarl, feral aggressive tribal rage",
+
+    "satyr-male": "sly, silky, wicked mocking amusement, corrupting whisper",
+
+    "scourge-female-magic": "slow, hollow, chilling arcane poise, sinister restrained pitch",
+    "scourge-female-standard": "slow, flat, eerie haunting calm, dry bitter restraint",
+    "scourge-female-warrior": "cold, hollow, ruthless, clipped grim menace",
+    "scourge-male-dark": "slow, sinister, dry hollow rasp, eerie sardonic calm",
+    "scourge-male-standard": "slow, flat, hollow, weary cynical gloom, little pitch variation",
+    "scourge-male-warrior": "cold, hollow, raspy menace, slow grim clipped delivery",
+
+    "skybourneelf-female-3773": "refined, bright, confident, luminous aristocratic poise",
+    "skybourneelf-female-3774": "gentle, airy, graceful, warm celestial elegance",
+    "skybourneelf-male-3775": "earnest, bright, articulate, poised skyborne idealism",
+    "skybourneelf-male-3776": "composed, noble, clear, measured majestic eloquence",
+
+    "spirithealer": "ethereal, serene, slow compassionate calm, otherworldly hush",
+
+    "tauren-female-official": "warm, dignified, strong, calm steady matriarch presence",
+    "tauren-female-shaman": "gentle, deep, spiritual warmth, soothing earthbound rhythm",
+    "tauren-female-standard": "warm, kind, grounded, steady unhurried sincerity",
+    "tauren-male-elder": "slow, deeply resonant, wise, gentle earthbound warmth",
+    "tauren-male-shaman": "deep, spiritual, reverent, calm rhythmic ancestral cadence",
+    "tauren-male-warrior": "deep, booming, noble strength, steady resonant pace",
+
+    "titan-female": "grand, resonant, serene cosmic authority, solemn measured majesty",
+
+    "troll-female-laidback": "relaxed, rhythmic, easygoing charm, unhurried knowing warmth",
+    "troll-female-old": "raspy, aged, eerie voodoo wisdom, slow rhythmic cunning",
+    "troll-female-standard": "confident, lively, rhythmic sway, bold spirited charm",
+    "troll-male-dark": "low, sly, ominous, slow rhythmic shadow menace",
+    "troll-male-shaman": "mystical, rhythmic, laid-back, eerie knowing loa tone",
+    "troll-male-standard": "easygoing, lively, rhythmic sway, playful streetwise warmth",
+
+    "zombie": "slow, groaning, mindless hollow rasp, slurred dead monotone"
   }
 }
