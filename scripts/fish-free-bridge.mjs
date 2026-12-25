@@ -467,7 +467,8 @@ export async function synthesizeWithFish({ voice, input, model, instructions }) 
     text,
     temperature: resolved.temperature,
     top_p: resolved.top_p,
-    prosody: { speed: resolved.speed },
+    // Free Fish Audio models (s3-pro-free / s2.1-pro-free) reject custom prosody.speed with HTTP 400
+    ...(!FREE_MODELS.has(chosenModel) && resolved.speed !== 1.0 ? { prosody: { speed: resolved.speed } } : {}),
     format: "mp3",
     sample_rate: 44100,
     mp3_bitrate: 128,
