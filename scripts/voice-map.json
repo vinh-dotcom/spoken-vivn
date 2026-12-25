@@ -109,6 +109,22 @@
     "quillboar-female": { "voice_id": "WoW Orc Nu", "speed": 0.98, "temperature": 0.84, "note": "Quillboar nữ" },
     "satyr-male": { "voice_id": "WoW Undead Nam", "speed": 1.02, "temperature": 0.86, "note": "Quỷ Satyr" },
     "spirithealer": { "voice_id": "WoW Elf Nu", "speed": 0.88, "temperature": 0.62, "note": "Linh hồn Hồi sinh Spirit Healer" },
-    "zombie": { "voice_id": "WoW Monster", "speed": 0.84, "temperature": 0.7, "note": "Xác sống Zombie" }
+    "keeperofthegrove": { "voice_id": "Wow Elf Nam 2", "speed": 0.92, "temperature": 0.68, "note": "Thần rừng Keeper of the Grove" },
+    "titan-female": { "voice_id": "WoW Elf Nu", "speed": 0.9, "temperature": 0.66, "note": "Nữ Titan / Watcher" },
+    "zombie": { "voice_id": "WoW Monster", "speed": 0.84, "temperature": 0.7, "note": "Xác sống Zombie" },
+
+    "hero-cairne": { "voice_id": "WoW Tauren Nam", "speed": 0.92, "temperature": 0.66, "note": "Tù trưởng Cairne Bloodhoof" },
+    "hero-gazlowe": { "voice_id": "WoW Gnome Goblin Nam", "speed": 1.05, "temperature": 0.9, "note": "Kỹ sư trưởng Gazlowe" },
+    "hero-jaina": { "voice_id": "WoW Human Nu", "speed": 0.97, "temperature": 0.75, "note": "Đại Pháp sư Jaina Proudmoore" },
+    "hero-magatha": { "voice_id": "WoW Undead Nu", "speed": 0.92, "temperature": 0.72, "note": "Trưởng lão Magatha Grimtotem" },
+    "hero-magni": { "voice_id": "WoW Dwarf Nam", "speed": 0.95, "temperature": 0.78, "note": "Vua Magni Bronzebeard" },
+    "hero-mekkatorque": { "voice_id": "WoW Gnome Goblin Nam", "speed": 1.06, "temperature": 0.9, "note": "Đại Kỹ sư Gelbin Mekkatorque" },
+    "hero-revilgaz": { "voice_id": "WoW Gnome Goblin Nam", "speed": 1.0, "temperature": 0.86, "note": "Nam tước Baron Revilgaz" },
+    "hero-rexxar": { "voice_id": "Wow Orc Nam 2", "speed": 0.94, "temperature": 0.74, "note": "Thợ săn Rexxar" },
+    "hero-staghelm": { "voice_id": "Wow Elf Nam 2", "speed": 0.94, "temperature": 0.7, "note": "Đại Druid Fandral Staghelm" },
+    "hero-sylvanas": { "voice_id": "WoW Undead Nu", "speed": 0.94, "temperature": 0.68, "note": "Nữ hoàng Sylvanas Windrunner" },
+    "hero-thrall": { "voice_id": "Wow Orc Nam 2", "speed": 0.95, "temperature": 0.76, "note": "Đại Tù trưởng Thrall" },
+    "hero-tyrande": { "voice_id": "WoW Elf Nu", "speed": 0.95, "temperature": 0.7, "note": "Nữ Tư tế tối cao Tyrande Whisperwind" },
+    "hero-voljin": { "voice_id": "WoW Troll Nam", "speed": 0.95, "temperature": 0.8, "note": "Thủ lĩnh Vol'jin" }
   }
 }
