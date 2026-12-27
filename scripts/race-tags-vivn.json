@@ -1,15 +1,22 @@
 {
   "locale": "viVN",
-  "note": "Complete WoW-authentic slot-level Direction tags for all 101 live spoken.quest voice slots (PATCH /api/v1/race-tags). Race-level accent keys are intentionally omitted so Vietnamese speech never picks up foreign accents. Audited against Spoken's suggested-directions.ts and Warcraft Classic/Forever lore.",
+  "note": "Complete WoW-authentic slot-level Direction tags for all 109 live spoken.quest voice slots (PATCH /api/v1/race-tags). Race-level accent keys are intentionally omitted so Vietnamese speech never picks up foreign accents. Audited against Spoken's suggested-directions.ts and Warcraft Classic/Forever lore.",
   "raceTags": {
     "abomination": "slow, dim-witted, deep guttural voice, lumbering cadence",
     "ancient": "ancient, slow, deep, resonant, timeless wooden calm",
 
+    "banshee-female": "haunting, hollow, sorrowful spectral edge, icy ethereal whisper, bitter tragic menace",
+
     "bloodelf-female": "elegant, cool, poised, subtle aristocratic confidence",
     "bloodelf-male": "smooth, haughty, charismatic, refined aristocratic wit",
 
+    "broken-male": "raspy, weathered, weary deep rasp, burdened sorrow, slow solemn grit",
+
     "centaur-female": "fierce, wild, harsh tribal pride, commanding bark",
     "centaur-male": "brutal, gravelly, aggressive nomad warlord, harsh cadence",
+
+    "dragon-female": "regal, deeply resonant, ancient majestic authority, commanding slow poise, fierce pride",
+    "dragon-male": "deep, booming, ancient majestic resonance, commanding solemn wisdom, ominous power",
 
     "dryad": "light, playful, cheerful woodland spirit, melodic energy",
 
@@ -23,7 +30,7 @@
     "elemental-earth": "deep, rumbling, slow, heavy stone gravitas",
     "elemental-fire": "crackling intensity, fierce booming wrath, fiery energy",
     "elemental-nature": "drawling, dragging out every syllable, primal forest hush",
-    "elemental-water": "fluid, calm, deep echoing serenity, flowing rhythm",
+    "elemental-water": "fluid, calm, deep resonant serenity, smooth flowing cadence, cool ancient hush",
     "elemental-wind": "airy, swift, breathless urgency, whistling restlessness",
 
     "furbolg-female": "raspy, growly, prickly, protective tribal edge",
@@ -65,11 +72,13 @@
     "human-female-warrior": "fierce, confident, determined, strong heroic energy",
     "human-male-kid": "eager, lively, innocent youthful excitement, bright pace",
     "human-male-official": "commanding, dignified, stern authority, measured delivery",
+    "human-male-pirate": "boisterous, swaggering, rough salty grit, roguish amused bravado, loud hearty cadence",
     "human-male-standard": "natural, grounded, warm conversational tone, expressive",
     "human-male-warrior": "bold, battle-hardened, resolute, assertive heroic grit",
 
     "imp": "high, squeaky, cheeky, sarcastic frantic little demon",
 
+    "keeper": "solemn, deep, ancient noble guardian, measured resonant wisdom, timeless authority",
     "keeperofthegrove": "noble, deep, ancient forest guardian, solemn melodic wisdom",
 
     "narrator-male": "calm, warm storyteller, measured dramatic pace, evocative narration",
@@ -98,6 +107,8 @@
     "quillboar-female": "harsh, snorting rasp, territorial fierce aggression",
     "quillboar-male": "guttural, grunting snarl, feral aggressive tribal rage",
 
+    "robot": "flat, detached, precise mechanical cadence, even clipped rhythm, emotionless",
+
     "satyr-male": "sly, silky, wicked mocking amusement, corrupting whisper",
 
     "scourge-female-magic": "slow, hollow, chilling arcane poise, sinister restrained pitch",
@@ -112,6 +123,7 @@
     "skybourneelf-male-3775": "earnest, bright, articulate, poised skyborne idealism",
     "skybourneelf-male-3776": "composed, noble, clear, measured majestic eloquence",
 
+    "spirit": "soft, breathy, distant ethereal hush, slow sorrowful serenity, ghostly calm",
     "spirithealer": "ethereal, serene, slow compassionate calm, otherworldly hush",
 
     "tauren-female-official": "warm, dignified, strong, calm steady matriarch presence",
