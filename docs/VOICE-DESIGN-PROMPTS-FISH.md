@@ -214,15 +214,75 @@ Tài liệu này được thiết kế chuẩn theo khuyến nghị thực chi�
 
 ---
 
+## 18. Dragon Nam (`dragon-male`)
+- **Prompt:**
+  ```text
+  An ancient, majestic male dragon lord sounding like a towering 55-year-old sovereign. Unmistakably masculine, very deep booming bass-baritone with grand chest resonance, dark noble richness, and effortless imperial weight. Speaks slowly with commanding poise, timeless wisdom, and intimidating pride; regal and awe-inspiring, never rushed or humble. Native Vietnamese speaker. Soft, gentle s sounds, recorded close to the microphone, no room echo.
+  ```
+- **Preview text (~210 ký tự):**
+  ```text
+  Kẻ phàm trần nhỏ bé... Ngươi dám bước vào hang ổ của Long Tộc cổ đại mà không hề run sợ sao? Tốt lắm! Thời đại của những lời thề cũ sắp quay trở lại rồi — hãy lắng nghe cho kỹ, vì ta không lặp lại lần thứ hai đâu!
+  ```
+
+---
+
+## 19. Dragon Nữ (`dragon-female`)
+- **Prompt:**
+  ```text
+  An ancient, regal female dragon queen sounding around 45 years old. Unmistakably feminine, deep velvety contralto with grand resonance, luminous majesty, and fierce sovereign poise. Speaks at a stately, commanding pace with imperial warmth, ancient insight, and formidable pride; noble and captivating, never light, girlish, or frantic. Native Vietnamese speaker. Soft, gentle s sounds, recorded close to the microphone, no room echo.
+  ```
+- **Preview text (~210 ký tự):**
+  ```text
+  Hỡi người con của Azeroth... Ngươi đã vượt qua muôn vàn thử thách để đứng trước mặt ta ngày hôm nay sao? Can đảm lắm! Bóng tối đang trỗi dậy phía chân trời kia — hãy nhận lấy lời chúc phúc này và bảo vệ thế giới!
+  ```
+
+---
+
+## 20. Broken Draenei Nam (`broken-male`)
+- **Prompt:**
+  ```text
+  A weathered 55-year-old male outcast warrior burdened by ancient exile. Unmistakably masculine, low raspy baritone with worn gravel, tired breathy weight, and quiet stoic dignity. Speaks slowly with heavy sorrow, hardened endurance, and solemn sincerity; rough and tragic, never cheerful, boastful, or bright. Native Vietnamese speaker. Soft, gentle s sounds, recorded close to the microphone, no room echo.
+  ```
+- **Preview text (~210 ký tự):**
+  ```text
+  Ánh sáng đã bỏ rơi chúng ta từ rất lâu rồi, lữ khách ạ... Ngươi nhìn thấy vết sẹo trên gương mặt này không? Quê hương ta đã hóa thành tro bụi! Nhưng nếu ngươi sẵn lòng giúp đỡ, ta vẫn còn đủ sức cầm vũ khí chiến đấu!
+  ```
+
+---
+
+## 21. Human Hải tặc Nam (`human-male-pirate`) *(tuỳ chọn — có thể tái sử dụng `04. Dwarf Nam`)*
+- **Prompt:**
+  ```text
+  A 42-year-old swaggering male pirate captain and sea rogue. Unmistakably masculine, rough mid-low baritone with salty throat rasp, bold laugh, and brazen tavern grit. Speaks loudly with boisterous bravado, sly humor, and carefree cockiness; rowdy, fearless, and charismatic, never stiff, polite, or quiet. Native Vietnamese speaker. Soft, gentle s sounds, recorded close to the microphone, no room echo.
+  ```
+- **Preview text (~210 ký tự):**
+  ```text
+  Hà hà! Cầm chắc tay lái lên nào anh em! Ngươi nghĩ đám hải quân kia đủ sức đuổi kịp con tàu này sao? Mơ đi nhé! Mang thùng rượu rum lại đây — đêm nay chúng ta chia kho báu, kẻ nào chậm chân thì mất phần ráng chịu!
+  ```
+
+---
+
+## 22. Robot / Người máy (`robot`)
+- **Prompt:**
+  ```text
+  An artificial mechanical construct and automated archive sentinel. Neutral masculine-leaning mid-range voice with steady, dry precision, even flat pitch, and clean synthetic restraint. Speaks in measured, clipped, methodical bursts with calm detachment and zero emotional warmth; orderly and robotic, never casual, breathy, or dramatic. Native Vietnamese speaker. Soft, gentle s sounds, recorded close to the microphone, no room echo.
+  ```
+- **Preview text (~210 ký tự):**
+  ```text
+  Khởi động hệ thống hoàn tất. Phát hiện sinh vật sống trong phạm vi mười mét! Xác nhận mã định danh thất bại... Cảnh báo: vui lòng xuất trình thẻ thông hành hợp lệ ngay lập tức, hoặc rời khỏi khu vực thử nghiệm này!
+  ```
+
+---
+
 ## Quy trình làm nhanh trên `spoken.quest`
 
-1. **Đẩy trước 43 `Direction` chuẩn lên Spoken bằng 1 lệnh:**
+1. **Đẩy toàn bộ 109 `Direction` chuẩn lên Spoken bằng 1 lệnh:**
    ```bash
    git pull
    node scripts/sync-race-tags.mjs push --yes
    ```
-2. **Tạo 17 giọng mẫu trên `https://spoken.quest/viVN/voices/design`:**
-   - Chọn 1 slot đại diện cho mỗi nhóm (ví dụ `bloodelf-male`, `orc-male-guard`, `dwarf-male-standard`…).
-   - Dán **Prompt** + **Preview text** tương ứng ở trên → bấm **Design 3 previews** → nghe thử 3 bản và chọn bản nghe tự nhiên, giàu cảm xúc nhất (ưu tiên bản có `Recommended` / `s-level` thấp).
-   - Lưu/tải clip mẫu 15–20 giây đó làm **fish.audio reference** cho nhóm slot tương ứng (ví dụ 3 slot `orc-male-*` dùng chung clip `09. Orc Nam`, kết hợp 3 `Direction` khác nhau đã đẩy ở Bước 1).
+2. **Tạo giọng mẫu trên `https://spoken.quest/viVN/voices/design` (hoặc Google AI Studio / ElevenLabs web):**
+   - Chọn 1 slot đại diện cho mỗi nhóm (ví dụ `bloodelf-male`, `orc-male-guard`, `dragon-male`…).
+   - Dán **Prompt** + **Preview text** tương ứng ở trên → chọn bản nghe tự nhiên, giàu cảm xúc nhất (ưu tiên bản có `Recommended` / `s-level` thấp).
+   - Lưu clip mẫu 15–20 giây đó làm **fish.audio reference** cho nhóm slot tương ứng (kết hợp 109 `Direction` đã đẩy ở Bước 1).
 3. **Bật `fish.audio` → chọn model `S3 Pro (free)` (`s3-pro-free`)** và test thử 5–10 câu ngay trên `https://spoken.quest/viVN` để nghe sự khác biệt!

@@ -214,6 +214,15 @@
     "hero-sylvanas": { "profile": "undead-nu", "speed": 0.95 },
     "hero-thrall": { "profile": "orc-nam", "speed": 0.96 },
     "hero-tyrande": { "profile": "elf-nu", "speed": 0.96 },
-    "hero-voljin": { "profile": "troll-nam", "speed": 0.96 }
+    "hero-voljin": { "profile": "troll-nam", "speed": 0.96 },
+
+    "banshee-female": { "profile": "undead-nu", "speed": 0.94 },
+    "broken-male": { "profile": "orc-nam", "speed": 0.93 },
+    "dragon-female": { "profile": "elf-nu", "speed": 0.92 },
+    "dragon-male": { "profile": "tauren-nam", "speed": 0.92 },
+    "human-male-pirate": { "profile": "dwarf-nam", "speed": 1.02 },
+    "keeper": { "profile": "elf-nam", "speed": 0.94 },
+    "robot": { "profile": "undead-nam", "speed": 1.0 },
+    "spirit": { "profile": "elf-nu", "speed": 0.92 }
   }
 }

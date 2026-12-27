@@ -125,6 +125,15 @@
     "hero-sylvanas": { "voice_id": "WoW Undead Nu", "speed": 0.94, "temperature": 0.68, "note": "Nữ hoàng Sylvanas Windrunner" },
     "hero-thrall": { "voice_id": "Wow Orc Nam 2", "speed": 0.95, "temperature": 0.76, "note": "Đại Tù trưởng Thrall" },
     "hero-tyrande": { "voice_id": "WoW Elf Nu", "speed": 0.95, "temperature": 0.7, "note": "Nữ Tư tế tối cao Tyrande Whisperwind" },
-    "hero-voljin": { "voice_id": "WoW Troll Nam", "speed": 0.95, "temperature": 0.8, "note": "Thủ lĩnh Vol'jin" }
+    "hero-voljin": { "voice_id": "WoW Troll Nam", "speed": 0.95, "temperature": 0.8, "note": "Thủ lĩnh Vol'jin" },
+
+    "banshee-female": { "voice_id": "WoW Undead Nu", "speed": 0.93, "temperature": 0.68, "note": "Nữ yêu hồn Banshee" },
+    "broken-male": { "voice_id": "Wow Orc Nam 2", "speed": 0.92, "temperature": 0.72, "note": "Broken Draenei / Lost One" },
+    "dragon-female": { "voice_id": "WoW Elf Nu", "speed": 0.92, "temperature": 0.68, "note": "Rồng cái / Dragonflight nữ" },
+    "dragon-male": { "voice_id": "WoW Tauren Nam", "speed": 0.91, "temperature": 0.68, "note": "Rồng đực / Dragonflight nam" },
+    "human-male-pirate": { "voice_id": "WoW Dwarf Nam", "speed": 1.02, "temperature": 0.86, "note": "Hải tặc Human" },
+    "keeper": { "voice_id": "Wow Elf Nam 2", "speed": 0.93, "temperature": 0.68, "note": "Người bảo hộ cổ đại Keeper" },
+    "robot": { "voice_id": "WoW Undead Nam", "speed": 1.0, "temperature": 0.62, "note": "Người máy / Mechanical" },
+    "spirit": { "voice_id": "WoW Elf Nu", "speed": 0.9, "temperature": 0.64, "note": "Linh hồn / Oan hồn" }
   }
 }
